@@ -1,0 +1,2781 @@
+[
+  {
+    "id": "bytedance",
+    "name": "字节跳动",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "alibaba",
+    "name": "阿里巴巴",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "tencent",
+    "name": "腾讯",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "baidu",
+    "name": "百度",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "meituan",
+    "name": "美团",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "jd",
+    "name": "京东",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "pdd",
+    "name": "拼多多",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "kuaishou",
+    "name": "快手",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "netease-internet",
+    "name": "网易(互联网板块)",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "didi",
+    "name": "滴滴",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "ctrip",
+    "name": "携程",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "bilibili",
+    "name": "哔哩哔哩",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "kingsoft-office",
+    "name": "金山办公",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "sohu",
+    "name": "搜狐",
+    "groupId": "technology",
+    "industryId": "internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek(深度求索)",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "moonshot",
+    "name": "月之暗面(Kimi)",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "zhipu",
+    "name": "智谱AI(Z.ai)",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "stepfun",
+    "name": "阶跃星辰",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "sensetime",
+    "name": "商汤科技",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "iflytek",
+    "name": "科大讯飞",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "state"
+  },
+  {
+    "id": "kunlunwanwei",
+    "name": "昆仑万维",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "unknown"
+  },
+  {
+    "id": "4paradigm",
+    "name": "第四范式",
+    "groupId": "technology",
+    "industryId": "ai-llm",
+    "nature": "state"
+  },
+  {
+    "id": "smic",
+    "name": "中芯国际",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "hygon",
+    "name": "海光信息",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "cambricon",
+    "name": "寒武纪",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "cxmt",
+    "name": "长鑫存储",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "ymtc",
+    "name": "长江存储",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "huahong",
+    "name": "华虹集团",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "state"
+  },
+  {
+    "id": "naura",
+    "name": "北方华创",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "state"
+  },
+  {
+    "id": "amec",
+    "name": "中微公司",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "jhicc",
+    "name": "晋华集成电路",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "montage",
+    "name": "澜起科技",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "huawei",
+    "name": "华为",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "dji",
+    "name": "大疆DJI",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "xiaomi",
+    "name": "小米",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "oppo",
+    "name": "OPPO",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "vivo",
+    "name": "vivo",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "honor",
+    "name": "荣耀",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "zte",
+    "name": "中兴通讯",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "lenovo",
+    "name": "联想",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "boe",
+    "name": "京东方BOE",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "hikvision",
+    "name": "海康威视",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "transsion",
+    "name": "传音控股",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "dahua",
+    "name": "大华股份",
+    "groupId": "technology",
+    "industryId": "consumer-electronics",
+    "nature": "unknown"
+  },
+  {
+    "id": "mihoyo",
+    "name": "米哈游",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "tencent-ieg",
+    "name": "腾讯互娱IEG",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "netease-games",
+    "name": "网易游戏(互娱)",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "hypergryph",
+    "name": "鹰角网络",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "lilith",
+    "name": "莉莉丝",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "papergames",
+    "name": "叠纸游戏",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "37games",
+    "name": "三七互娱",
+    "groupId": "technology",
+    "industryId": "gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "airchina",
+    "name": "中国国际航空(Air China)",
+    "groupId": "public",
+    "industryId": "aviation-civil",
+    "nature": "state"
+  },
+  {
+    "id": "ceair",
+    "name": "中国东方航空(CEC)",
+    "groupId": "public",
+    "industryId": "aviation-civil",
+    "nature": "state"
+  },
+  {
+    "id": "csair",
+    "name": "中国南方航空(CSN)",
+    "groupId": "public",
+    "industryId": "aviation-civil",
+    "nature": "state"
+  },
+  {
+    "id": "spring-airlines",
+    "name": "春秋航空",
+    "groupId": "public",
+    "industryId": "aviation-civil",
+    "nature": "private"
+  },
+  {
+    "id": "cosco-shipping",
+    "name": "中国远洋海运集团(COSCO)",
+    "groupId": "public",
+    "industryId": "shipping-port",
+    "nature": "state"
+  },
+  {
+    "id": "sipg",
+    "name": "上港集团(SIPG)",
+    "groupId": "public",
+    "industryId": "shipping-port",
+    "nature": "state"
+  },
+  {
+    "id": "sf-express",
+    "name": "顺丰集团",
+    "groupId": "finance",
+    "industryId": "logistics-express",
+    "nature": "unknown"
+  },
+  {
+    "id": "zto-express",
+    "name": "中通快递(ZTO)",
+    "groupId": "finance",
+    "industryId": "logistics-express",
+    "nature": "unknown"
+  },
+  {
+    "id": "cainiao",
+    "name": "菜鸟集团",
+    "groupId": "finance",
+    "industryId": "logistics-express",
+    "nature": "unknown"
+  },
+  {
+    "id": "xinhua",
+    "name": "新华通讯社",
+    "groupId": "public",
+    "industryId": "media-publishing",
+    "nature": "unknown"
+  },
+  {
+    "id": "cmg",
+    "name": "中央广播电视总台(CMG)",
+    "groupId": "public",
+    "industryId": "media-publishing",
+    "nature": "unknown"
+  },
+  {
+    "id": "china-everbright-env",
+    "name": "中国光大环境(集团)",
+    "groupId": "energy",
+    "industryId": "environmental",
+    "nature": "unknown"
+  },
+  {
+    "id": "longping-hightech",
+    "name": "隆平高科",
+    "groupId": "consumer",
+    "industryId": "agriculture-seed",
+    "nature": "unknown"
+  },
+  {
+    "id": "syngenta",
+    "name": "先正达集团(Syngenta)",
+    "groupId": "consumer",
+    "industryId": "agriculture-seed",
+    "nature": "unknown"
+  },
+  {
+    "id": "arcsoft",
+    "name": "虹软科技",
+    "groupId": "technology",
+    "industryId": "ai-bigdata",
+    "nature": "unknown"
+  },
+  {
+    "id": "sangfor",
+    "name": "深信服",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "unknown"
+  },
+  {
+    "id": "qianxin",
+    "name": "奇安信",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "state"
+  },
+  {
+    "id": "venustech",
+    "name": "启明星辰",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "state"
+  },
+  {
+    "id": "nsfocus",
+    "name": "绿盟科技",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "unknown"
+  },
+  {
+    "id": "kingsoft-cloud",
+    "name": "金山云",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "unknown"
+  },
+  {
+    "id": "volcengine",
+    "name": "火山引擎",
+    "groupId": "technology",
+    "industryId": "cloud-security",
+    "nature": "unknown"
+  },
+  {
+    "id": "xiaohongshu",
+    "name": "小红书",
+    "groupId": "technology",
+    "industryId": "consumer-internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "bosszhipin",
+    "name": "BOSS直聘",
+    "groupId": "technology",
+    "industryId": "consumer-internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "weibo",
+    "name": "微博",
+    "groupId": "technology",
+    "industryId": "consumer-internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "soul",
+    "name": "Soul App",
+    "groupId": "technology",
+    "industryId": "consumer-internet",
+    "nature": "unknown"
+  },
+  {
+    "id": "neusoft",
+    "name": "东软集团",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "unknown"
+  },
+  {
+    "id": "yonyou",
+    "name": "用友网络",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "state"
+  },
+  {
+    "id": "hundsun",
+    "name": "恒生电子",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "unknown"
+  },
+  {
+    "id": "kingdee",
+    "name": "金蝶国际",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "unknown"
+  },
+  {
+    "id": "glodon",
+    "name": "广联达",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "unknown"
+  },
+  {
+    "id": "fanruan",
+    "name": "帆软软件",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "state"
+  },
+  {
+    "id": "weimob",
+    "name": "微盟集团",
+    "groupId": "technology",
+    "industryId": "software-saas",
+    "nature": "unknown"
+  },
+  {
+    "id": "chinamobile",
+    "name": "中国移动",
+    "groupId": "technology",
+    "industryId": "telecom",
+    "nature": "state"
+  },
+  {
+    "id": "chinaunicom",
+    "name": "中国联通",
+    "groupId": "technology",
+    "industryId": "telecom",
+    "nature": "state"
+  },
+  {
+    "id": "chinatelecom",
+    "name": "中国电信",
+    "groupId": "technology",
+    "industryId": "telecom",
+    "nature": "state"
+  },
+  {
+    "id": "chinatower",
+    "name": "中国铁塔",
+    "groupId": "technology",
+    "industryId": "telecom",
+    "nature": "unknown"
+  },
+  {
+    "id": "fiberhome",
+    "name": "烽火通信(中国信科)",
+    "groupId": "technology",
+    "industryId": "telecom",
+    "nature": "state"
+  },
+  {
+    "id": "byd",
+    "name": "比亚迪",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "xpeng",
+    "name": "小鹏集团",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "li-auto",
+    "name": "理想汽车",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "geely",
+    "name": "吉利控股集团",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "changan",
+    "name": "长安汽车",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "state"
+  },
+  {
+    "id": "gwm",
+    "name": "长城汽车",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "yinwang",
+    "name": "引望智能(原华为车BU)",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "unknown"
+  },
+  {
+    "id": "sgm",
+    "name": "上汽通用/泛亚",
+    "groupId": "manufacturing",
+    "industryId": "nev",
+    "nature": "foreign"
+  },
+  {
+    "id": "unitree",
+    "name": "宇树科技",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "agibot",
+    "name": "智元机器人(AGIBOT)",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "ubtech",
+    "name": "优必选",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "fourier",
+    "name": "傅利叶智能",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "galbot",
+    "name": "银河通用",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "zoomlion",
+    "name": "中联重科(机器人方向/中科云谷)",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "pony-ai",
+    "name": "小马智行(Pony.ai)",
+    "groupId": "manufacturing",
+    "industryId": "autonomous-driving",
+    "nature": "unknown"
+  },
+  {
+    "id": "momenta",
+    "name": "Momenta",
+    "groupId": "manufacturing",
+    "industryId": "autonomous-driving",
+    "nature": "unknown"
+  },
+  {
+    "id": "wecar",
+    "name": "文远知行(WeRide)",
+    "groupId": "manufacturing",
+    "industryId": "autonomous-driving",
+    "nature": "unknown"
+  },
+  {
+    "id": "horizon-robotics",
+    "name": "地平线",
+    "groupId": "manufacturing",
+    "industryId": "autonomous-driving",
+    "nature": "unknown"
+  },
+  {
+    "id": "catl",
+    "name": "宁德时代",
+    "groupId": "manufacturing",
+    "industryId": "battery-storage",
+    "nature": "unknown"
+  },
+  {
+    "id": "envision",
+    "name": "远景能源/科技",
+    "groupId": "manufacturing",
+    "industryId": "battery-storage",
+    "nature": "unknown"
+  },
+  {
+    "id": "eve",
+    "name": "亿纬锂能",
+    "groupId": "manufacturing",
+    "industryId": "battery-storage",
+    "nature": "unknown"
+  },
+  {
+    "id": "calb",
+    "name": "中创新航",
+    "groupId": "manufacturing",
+    "industryId": "battery-storage",
+    "nature": "state"
+  },
+  {
+    "id": "svolt",
+    "name": "蜂巢能源",
+    "groupId": "manufacturing",
+    "industryId": "battery-storage",
+    "nature": "unknown"
+  },
+  {
+    "id": "sungrow",
+    "name": "阳光电源",
+    "groupId": "manufacturing",
+    "industryId": "solar-wind",
+    "nature": "unknown"
+  },
+  {
+    "id": "goldwind",
+    "name": "金风科技",
+    "groupId": "manufacturing",
+    "industryId": "solar-wind",
+    "nature": "unknown"
+  },
+  {
+    "id": "jinko",
+    "name": "晶科能源",
+    "groupId": "manufacturing",
+    "industryId": "solar-wind",
+    "nature": "unknown"
+  },
+  {
+    "id": "longi",
+    "name": "隆基绿能",
+    "groupId": "manufacturing",
+    "industryId": "solar-wind",
+    "nature": "unknown"
+  },
+  {
+    "id": "sany",
+    "name": "三一集团",
+    "groupId": "manufacturing",
+    "industryId": "equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "xcmg",
+    "name": "徐工集团",
+    "groupId": "manufacturing",
+    "industryId": "equipment",
+    "nature": "state"
+  },
+  {
+    "id": "weichai",
+    "name": "潍柴动力(山东重工)",
+    "groupId": "manufacturing",
+    "industryId": "equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "casic",
+    "name": "中国航天科工集团",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "casc",
+    "name": "中国航天科技集团",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "unknown"
+  },
+  {
+    "id": "avic",
+    "name": "中国航空工业集团(中航工业)",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "norinco",
+    "name": "中国兵器工业集团",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "aecc",
+    "name": "中国航空发动机集团(航发)",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "comac",
+    "name": "中国商飞",
+    "groupId": "manufacturing",
+    "industryId": "defense-aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "piotech",
+    "name": "拓荆科技",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "hwatsing",
+    "name": "华海清科",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "jingce",
+    "name": "精测电子(含上海精测)",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "skyverse",
+    "name": "中科飞测",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "novosense",
+    "name": "纳芯微电子",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "awinic",
+    "name": "艾为电子",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "unknown"
+  },
+  {
+    "id": "ckchip",
+    "name": "中科芯(中国电科58所)",
+    "groupId": "technology",
+    "industryId": "semiconductor",
+    "nature": "state"
+  },
+  {
+    "id": "desay-sv",
+    "name": "德赛西威",
+    "groupId": "manufacturing",
+    "industryId": "nev-battery",
+    "nature": "unknown"
+  },
+  {
+    "id": "sunwoda",
+    "name": "欣旺达",
+    "groupId": "manufacturing",
+    "industryId": "nev-battery",
+    "nature": "unknown"
+  },
+  {
+    "id": "wanxiang",
+    "name": "万向集团",
+    "groupId": "manufacturing",
+    "industryId": "nev-battery",
+    "nature": "unknown"
+  },
+  {
+    "id": "gotion",
+    "name": "国轩高科",
+    "groupId": "manufacturing",
+    "industryId": "nev-battery",
+    "nature": "unknown"
+  },
+  {
+    "id": "rept",
+    "name": "瑞浦兰钧",
+    "groupId": "manufacturing",
+    "industryId": "nev-battery",
+    "nature": "unknown"
+  },
+  {
+    "id": "dobot",
+    "name": "越疆科技(Dobot)",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "jaka",
+    "name": "节卡机器人",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "efort",
+    "name": "埃夫特",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "siasun",
+    "name": "新松机器人",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "state"
+  },
+  {
+    "id": "pudu",
+    "name": "普渡科技",
+    "groupId": "manufacturing",
+    "industryId": "robotics",
+    "nature": "unknown"
+  },
+  {
+    "id": "spacepioneer",
+    "name": "天兵科技",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "private"
+  },
+  {
+    "id": "hongqing",
+    "name": "鸿擎科技(蓝箭系)",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "unknown"
+  },
+  {
+    "id": "geespace",
+    "name": "星河动力",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "private"
+  },
+  {
+    "id": "ispace",
+    "name": "星际荣耀",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "private"
+  },
+  {
+    "id": "autoflight",
+    "name": "峰飞航空(AutoFlight)",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "unknown"
+  },
+  {
+    "id": "avic-uav",
+    "name": "中航无人机(成飞·翼龙)",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "aerofugia",
+    "name": "沃飞长空(吉利系)",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "unknown"
+  },
+  {
+    "id": "aisheng",
+    "name": "爱生技术(兵器工业·无人机)",
+    "groupId": "manufacturing",
+    "industryId": "aerospace",
+    "nature": "state"
+  },
+  {
+    "id": "goertek",
+    "name": "歌尔股份",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "huaqin",
+    "name": "华勤技术",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "longcheer",
+    "name": "龙旗科技",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "anker",
+    "name": "安克创新",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "bambulab",
+    "name": "拓竹科技(Bambu Lab)",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "narwal",
+    "name": "云鲸智能",
+    "groupId": "manufacturing",
+    "industryId": "consumer-hardware",
+    "nature": "unknown"
+  },
+  {
+    "id": "haitian",
+    "name": "海天集团(海天精工/海天国际)",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "jack",
+    "name": "杰克科技(JACK)",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "kede",
+    "name": "科德数控",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "huayi",
+    "name": "华翌智能装备(华盈智造)",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "chuangshiji",
+    "name": "创世纪(台群精机)",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "crrc-changke",
+    "name": "中车长客(长春轨道客车)",
+    "groupId": "manufacturing",
+    "industryId": "rail-transit",
+    "nature": "unknown"
+  },
+  {
+    "id": "crrc-times",
+    "name": "中车时代电气(株洲所)",
+    "groupId": "manufacturing",
+    "industryId": "rail-transit",
+    "nature": "unknown"
+  },
+  {
+    "id": "jinchuang",
+    "name": "今创集团",
+    "groupId": "manufacturing",
+    "industryId": "rail-transit",
+    "nature": "unknown"
+  },
+  {
+    "id": "shenzhou-gaotie",
+    "name": "神州高铁",
+    "groupId": "manufacturing",
+    "industryId": "rail-transit",
+    "nature": "state"
+  },
+  {
+    "id": "dinghan",
+    "name": "鼎汉技术",
+    "groupId": "manufacturing",
+    "industryId": "rail-transit",
+    "nature": "unknown"
+  },
+  {
+    "id": "tuopu",
+    "name": "拓普集团",
+    "groupId": "manufacturing",
+    "industryId": "auto-parts",
+    "nature": "unknown"
+  },
+  {
+    "id": "sanhuagroup",
+    "name": "三花智控",
+    "groupId": "manufacturing",
+    "industryId": "auto-parts",
+    "nature": "foreign"
+  },
+  {
+    "id": "joyson",
+    "name": "均胜电子",
+    "groupId": "manufacturing",
+    "industryId": "auto-parts",
+    "nature": "unknown"
+  },
+  {
+    "id": "xusheng",
+    "name": "旭升集团",
+    "groupId": "manufacturing",
+    "industryId": "auto-parts",
+    "nature": "unknown"
+  },
+  {
+    "id": "minth",
+    "name": "敏实集团",
+    "groupId": "manufacturing",
+    "industryId": "auto-parts",
+    "nature": "unknown"
+  },
+  {
+    "id": "cnpc",
+    "name": "中国石油",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "sinopec",
+    "name": "中国石化",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "cnooc",
+    "name": "中国海油",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "pipechina",
+    "name": "国家管网集团",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "chnenergy",
+    "name": "国家能源集团",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "chinacoal",
+    "name": "中煤集团",
+    "groupId": "energy",
+    "industryId": "traditional-energy",
+    "nature": "state"
+  },
+  {
+    "id": "whchem",
+    "name": "万华化学",
+    "groupId": "energy",
+    "industryId": "chemical",
+    "nature": "state"
+  },
+  {
+    "id": "rongsheng",
+    "name": "荣盛集团",
+    "groupId": "energy",
+    "industryId": "chemical",
+    "nature": "unknown"
+  },
+  {
+    "id": "hengli",
+    "name": "恒力集团",
+    "groupId": "energy",
+    "industryId": "chemical",
+    "nature": "state"
+  },
+  {
+    "id": "basf",
+    "name": "巴斯夫",
+    "groupId": "energy",
+    "industryId": "chemical",
+    "nature": "unknown"
+  },
+  {
+    "id": "dupont",
+    "name": "杜邦",
+    "groupId": "energy",
+    "industryId": "chemical",
+    "nature": "unknown"
+  },
+  {
+    "id": "zijin",
+    "name": "紫金矿业",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "unknown"
+  },
+  {
+    "id": "chinaminmetals",
+    "name": "中国五矿",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "state"
+  },
+  {
+    "id": "baowu",
+    "name": "中国宝武",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "state"
+  },
+  {
+    "id": "cmoc",
+    "name": "洛阳钼业",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "private"
+  },
+  {
+    "id": "huayou",
+    "name": "华友钴业",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "unknown"
+  },
+  {
+    "id": "chalco",
+    "name": "中铝集团",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "state"
+  },
+  {
+    "id": "jxcc",
+    "name": "江西铜业",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "state"
+  },
+  {
+    "id": "sgcc",
+    "name": "国家电网",
+    "groupId": "energy",
+    "industryId": "utilities",
+    "nature": "state"
+  },
+  {
+    "id": "csg",
+    "name": "南方电网",
+    "groupId": "energy",
+    "industryId": "utilities",
+    "nature": "state"
+  },
+  {
+    "id": "cecep",
+    "name": "中国节能环保集团",
+    "groupId": "energy",
+    "industryId": "utilities",
+    "nature": "state"
+  },
+  {
+    "id": "bewg",
+    "name": "北控水务",
+    "groupId": "energy",
+    "industryId": "utilities",
+    "nature": "state"
+  },
+  {
+    "id": "cosl",
+    "name": "中海油服(COSL)",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "unknown"
+  },
+  {
+    "id": "seg-sinopec",
+    "name": "中石化炼化工程(SEG)",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "unknown"
+  },
+  {
+    "id": "hengyi",
+    "name": "恒逸石化",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "private"
+  },
+  {
+    "id": "tinci",
+    "name": "天赐材料",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "unknown"
+  },
+  {
+    "id": "ronbay",
+    "name": "容百集团",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "unknown"
+  },
+  {
+    "id": "easpring",
+    "name": "当升科技",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "state"
+  },
+  {
+    "id": "putailai",
+    "name": "璞泰来",
+    "groupId": "energy",
+    "industryId": "oil-chem",
+    "nature": "unknown"
+  },
+  {
+    "id": "nr-electric",
+    "name": "南瑞继保",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "sac-nanzi",
+    "name": "国电南自",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "sieyuan",
+    "name": "思源电气",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "private"
+  },
+  {
+    "id": "pinggao",
+    "name": "平高电气(平高集团)",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "state"
+  },
+  {
+    "id": "xj-electric",
+    "name": "许继电气(许继集团)",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "state"
+  },
+  {
+    "id": "chint",
+    "name": "正泰集团",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "delixi",
+    "name": "德力西电气",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "foreign"
+  },
+  {
+    "id": "tbea",
+    "name": "特变电工",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "taikai",
+    "name": "泰开集团",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "jasolar",
+    "name": "晶澳科技",
+    "groupId": "energy",
+    "industryId": "pv-wind-hydrogen",
+    "nature": "unknown"
+  },
+  {
+    "id": "gcl-tech",
+    "name": "协鑫科技",
+    "groupId": "energy",
+    "industryId": "pv-wind-hydrogen",
+    "nature": "unknown"
+  },
+  {
+    "id": "mingyang",
+    "name": "明阳集团(明阳智能)",
+    "groupId": "energy",
+    "industryId": "pv-wind-hydrogen",
+    "nature": "unknown"
+  },
+  {
+    "id": "trinasolar",
+    "name": "天合光能",
+    "groupId": "energy",
+    "industryId": "pv-wind-hydrogen",
+    "nature": "unknown"
+  },
+  {
+    "id": "yankuang",
+    "name": "兖矿能源",
+    "groupId": "energy",
+    "industryId": "mining-resources",
+    "nature": "unknown"
+  },
+  {
+    "id": "shccig",
+    "name": "陕煤集团",
+    "groupId": "energy",
+    "industryId": "mining-resources",
+    "nature": "unknown"
+  },
+  {
+    "id": "sd-energy",
+    "name": "山东能源集团",
+    "groupId": "energy",
+    "industryId": "mining-resources",
+    "nature": "state"
+  },
+  {
+    "id": "jinneng",
+    "name": "晋能控股集团",
+    "groupId": "energy",
+    "industryId": "mining-resources",
+    "nature": "unknown"
+  },
+  {
+    "id": "cnmc-construction",
+    "name": "中煤矿建集团",
+    "groupId": "energy",
+    "industryId": "mining-resources",
+    "nature": "state"
+  },
+  {
+    "id": "icbc",
+    "name": "中国工商银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "state"
+  },
+  {
+    "id": "ccb",
+    "name": "中国建设银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "state"
+  },
+  {
+    "id": "abc",
+    "name": "中国农业银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "unknown"
+  },
+  {
+    "id": "boc",
+    "name": "中国银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "state"
+  },
+  {
+    "id": "cmb",
+    "name": "招商银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "unknown"
+  },
+  {
+    "id": "cib",
+    "name": "兴业银行",
+    "groupId": "finance",
+    "industryId": "banking",
+    "nature": "unknown"
+  },
+  {
+    "id": "cicc",
+    "name": "中金公司(CICC)",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "citics",
+    "name": "中信证券",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "htsc",
+    "name": "华泰证券",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "efunds",
+    "name": "易方达基金",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "chinaamc",
+    "name": "华夏基金",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "blackrock-cn",
+    "name": "贝莱德(中国)",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "pingan",
+    "name": "中国平安",
+    "groupId": "finance",
+    "industryId": "insurance-trust",
+    "nature": "unknown"
+  },
+  {
+    "id": "china-life",
+    "name": "中国人寿",
+    "groupId": "finance",
+    "industryId": "insurance-trust",
+    "nature": "state"
+  },
+  {
+    "id": "cpic",
+    "name": "中国太保",
+    "groupId": "finance",
+    "industryId": "insurance-trust",
+    "nature": "unknown"
+  },
+  {
+    "id": "citic-trust",
+    "name": "中信信托",
+    "groupId": "finance",
+    "industryId": "insurance-trust",
+    "nature": "state"
+  },
+  {
+    "id": "cosco",
+    "name": "中远海运",
+    "groupId": "finance",
+    "industryId": "commerce-logistics",
+    "nature": "state"
+  },
+  {
+    "id": "shein",
+    "name": "SHEIN",
+    "groupId": "finance",
+    "industryId": "commerce-logistics",
+    "nature": "unknown"
+  },
+  {
+    "id": "temu",
+    "name": "Temu(拼多多跨境)",
+    "groupId": "finance",
+    "industryId": "commerce-logistics",
+    "nature": "unknown"
+  },
+  {
+    "id": "csc",
+    "name": "中信建投",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "unknown"
+  },
+  {
+    "id": "gtja-haitong",
+    "name": "国泰海通(国泰君安+海通合并)",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "state"
+  },
+  {
+    "id": "gf-securities",
+    "name": "广发证券",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "unknown"
+  },
+  {
+    "id": "ebscn",
+    "name": "光大证券",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "unknown"
+  },
+  {
+    "id": "cmschina",
+    "name": "招商证券",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "unknown"
+  },
+  {
+    "id": "citic-group",
+    "name": "中信集团",
+    "groupId": "finance",
+    "industryId": "securities-ib",
+    "nature": "unknown"
+  },
+  {
+    "id": "cmb-network",
+    "name": "招银网络科技",
+    "groupId": "finance",
+    "industryId": "bank-fintech",
+    "nature": "unknown"
+  },
+  {
+    "id": "ccb-fintech",
+    "name": "建信金科",
+    "groupId": "finance",
+    "industryId": "bank-fintech",
+    "nature": "state"
+  },
+  {
+    "id": "antgroup",
+    "name": "蚂蚁集团",
+    "groupId": "finance",
+    "industryId": "bank-fintech",
+    "nature": "unknown"
+  },
+  {
+    "id": "duxiaoman",
+    "name": "度小满",
+    "groupId": "finance",
+    "industryId": "bank-fintech",
+    "nature": "unknown"
+  },
+  {
+    "id": "jd-technology",
+    "name": "京东科技(京东集团新星计划)",
+    "groupId": "finance",
+    "industryId": "bank-fintech",
+    "nature": "unknown"
+  },
+  {
+    "id": "picc",
+    "name": "中国人保集团",
+    "groupId": "finance",
+    "industryId": "insurance-am",
+    "nature": "unknown"
+  },
+  {
+    "id": "taikang",
+    "name": "泰康集团(泰康资产/泰康人寿)",
+    "groupId": "finance",
+    "industryId": "insurance-am",
+    "nature": "unknown"
+  },
+  {
+    "id": "nffund",
+    "name": "南方基金",
+    "groupId": "finance",
+    "industryId": "insurance-am",
+    "nature": "unknown"
+  },
+  {
+    "id": "cmb-wealth",
+    "name": "招银理财",
+    "groupId": "finance",
+    "industryId": "insurance-am",
+    "nature": "unknown"
+  },
+  {
+    "id": "citic-wealth",
+    "name": "信银理财",
+    "groupId": "finance",
+    "industryId": "insurance-am",
+    "nature": "unknown"
+  },
+  {
+    "id": "citic-futures",
+    "name": "中信期货",
+    "groupId": "finance",
+    "industryId": "futures-exchange",
+    "nature": "unknown"
+  },
+  {
+    "id": "gtja-futures",
+    "name": "国泰君安期货",
+    "groupId": "finance",
+    "industryId": "futures-exchange",
+    "nature": "unknown"
+  },
+  {
+    "id": "sse-tech",
+    "name": "上交所技术公司",
+    "groupId": "finance",
+    "industryId": "futures-exchange",
+    "nature": "unknown"
+  },
+  {
+    "id": "szse-group",
+    "name": "深交所及下属单位(深证通/深证信息)",
+    "groupId": "finance",
+    "industryId": "futures-exchange",
+    "nature": "unknown"
+  },
+  {
+    "id": "kinong",
+    "name": "金证股份",
+    "groupId": "finance",
+    "industryId": "futures-exchange",
+    "nature": "unknown"
+  },
+  {
+    "id": "pwc",
+    "name": "普华永道(PwC)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "deloitte",
+    "name": "德勤(Deloitte)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "kpmg",
+    "name": "毕马威(KPMG)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "ey",
+    "name": "安永(EY)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "grant-thornton",
+    "name": "致同会计师事务所",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "pccpa-bdo",
+    "name": "天健/立信/容诚等内资八大(合并条目)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "accenture",
+    "name": "埃森哲(Accenture)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "roland-berger",
+    "name": "罗兰贝格(Roland Berger)",
+    "groupId": "finance",
+    "industryId": "accounting-consulting",
+    "nature": "unknown"
+  },
+  {
+    "id": "chinacnd",
+    "name": "建发股份",
+    "groupId": "finance",
+    "industryId": "trade-supply-chain",
+    "nature": "state"
+  },
+  {
+    "id": "itg",
+    "name": "国贸股份",
+    "groupId": "finance",
+    "industryId": "trade-supply-chain",
+    "nature": "unknown"
+  },
+  {
+    "id": "wuchan",
+    "name": "物产中大",
+    "groupId": "finance",
+    "industryId": "trade-supply-chain",
+    "nature": "state"
+  },
+  {
+    "id": "xiangyu",
+    "name": "象屿股份",
+    "groupId": "finance",
+    "industryId": "trade-supply-chain",
+    "nature": "unknown"
+  },
+  {
+    "id": "sinomach",
+    "name": "国机集团(苏美达/国机贸易)",
+    "groupId": "finance",
+    "industryId": "trade-supply-chain",
+    "nature": "state"
+  },
+  {
+    "id": "hengrui",
+    "name": "恒瑞医药",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "beigene",
+    "name": "百济神州(BeOne)",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "innovent",
+    "name": "信达生物",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "akeso",
+    "name": "康方生物",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "zhifei",
+    "name": "智飞生物",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "private"
+  },
+  {
+    "id": "walvax",
+    "name": "沃森生物",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "sanshure",
+    "name": "三生制药",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "zailab",
+    "name": "再鼎医药",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "sirnaomics-xl",
+    "name": "仙乐健康",
+    "groupId": "consumer",
+    "industryId": "innovative-drug",
+    "nature": "unknown"
+  },
+  {
+    "id": "wuxiapptec",
+    "name": "药明康德",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "wuxibio",
+    "name": "药明生物",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "wuxixdc",
+    "name": "药明合联",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "asymchem",
+    "name": "凯莱英",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "tigermed",
+    "name": "泰格医药",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "pharmaron",
+    "name": "康龙化成",
+    "groupId": "consumer",
+    "industryId": "cxo",
+    "nature": "unknown"
+  },
+  {
+    "id": "mindray",
+    "name": "迈瑞医疗",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "unknown"
+  },
+  {
+    "id": "united-imaging",
+    "name": "联影医疗(联影集团)",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "unknown"
+  },
+  {
+    "id": "sinocare-bio",
+    "name": "圣湘生物",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "unknown"
+  },
+  {
+    "id": "wondfo",
+    "name": "万孚生物",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "unknown"
+  },
+  {
+    "id": "weigao",
+    "name": "威高集团(威高股份)",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "state"
+  },
+  {
+    "id": "gobroad",
+    "name": "高博医疗集团",
+    "groupId": "consumer",
+    "industryId": "medical-device",
+    "nature": "unknown"
+  },
+  {
+    "id": "sinopharm",
+    "name": "国药集团(中国医药集团)",
+    "groupId": "consumer",
+    "industryId": "pharma-commerce",
+    "nature": "state"
+  },
+  {
+    "id": "sphp",
+    "name": "上海医药",
+    "groupId": "consumer",
+    "industryId": "pharma-commerce",
+    "nature": "unknown"
+  },
+  {
+    "id": "cr-pharma",
+    "name": "华润医药",
+    "groupId": "consumer",
+    "industryId": "pharma-commerce",
+    "nature": "unknown"
+  },
+  {
+    "id": "aier",
+    "name": "爱尔眼科",
+    "groupId": "consumer",
+    "industryId": "pharma-commerce",
+    "nature": "unknown"
+  },
+  {
+    "id": "yunnanbaiyao",
+    "name": "云南白药",
+    "groupId": "consumer",
+    "industryId": "tcm-health",
+    "nature": "unknown"
+  },
+  {
+    "id": "cr-sanjiu",
+    "name": "华润三九",
+    "groupId": "consumer",
+    "industryId": "tcm-health",
+    "nature": "unknown"
+  },
+  {
+    "id": "dongee",
+    "name": "东阿阿胶",
+    "groupId": "consumer",
+    "industryId": "tcm-health",
+    "nature": "unknown"
+  },
+  {
+    "id": "astrazeneca-cn",
+    "name": "阿斯利康中国",
+    "groupId": "consumer",
+    "industryId": "mnc-pharma",
+    "nature": "unknown"
+  },
+  {
+    "id": "pfizer-cn",
+    "name": "辉瑞中国",
+    "groupId": "consumer",
+    "industryId": "mnc-pharma",
+    "nature": "unknown"
+  },
+  {
+    "id": "pg",
+    "name": "宝洁(P&G)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "unilever",
+    "name": "联合利华(Unilever)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "loreal",
+    "name": "欧莱雅(L'Oréal)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "nestle",
+    "name": "雀巢(Nestlé)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "miniso",
+    "name": "名创优品(MINISO)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "popmart",
+    "name": "泡泡玛特(POP MART)",
+    "groupId": "consumer",
+    "industryId": "fmcg-retail",
+    "nature": "unknown"
+  },
+  {
+    "id": "zhangmen",
+    "name": "张江高科(生物医药生态圈)",
+    "groupId": "consumer",
+    "industryId": "pharma-biotech",
+    "nature": "unknown"
+  },
+  {
+    "id": "sinobiologics",
+    "name": "国药中生(中国生物)",
+    "groupId": "consumer",
+    "industryId": "pharma-biotech",
+    "nature": "state"
+  },
+  {
+    "id": "yili",
+    "name": "伊利集团",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "mengniu",
+    "name": "蒙牛乳业",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "nongfu",
+    "name": "农夫山泉",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "haier-food",
+    "name": "海尔生物(食品冷链方向)",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "muyuan",
+    "name": "牧原股份",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "newhope",
+    "name": "新希望六和",
+    "groupId": "consumer",
+    "industryId": "agriculture",
+    "nature": "unknown"
+  },
+  {
+    "id": "beidahuang",
+    "name": "北大荒集团",
+    "groupId": "consumer",
+    "industryId": "agriculture",
+    "nature": "state"
+  },
+  {
+    "id": "crrc",
+    "name": "中国中车",
+    "groupId": "public",
+    "industryId": "rail-aviation",
+    "nature": "state"
+  },
+  {
+    "id": "china-railway",
+    "name": "国铁集团(18个铁路局)",
+    "groupId": "public",
+    "industryId": "rail-aviation",
+    "nature": "state"
+  },
+  {
+    "id": "xiamenair",
+    "name": "厦门航空",
+    "groupId": "public",
+    "industryId": "rail-aviation",
+    "nature": "unknown"
+  },
+  {
+    "id": "capital-airports",
+    "name": "首都机场集团",
+    "groupId": "public",
+    "industryId": "rail-aviation",
+    "nature": "state"
+  },
+  {
+    "id": "shanghai-airport",
+    "name": "上海机场集团",
+    "groupId": "public",
+    "industryId": "rail-aviation",
+    "nature": "unknown"
+  },
+  {
+    "id": "ctg",
+    "name": "中国旅游集团(含中免集团)",
+    "groupId": "public",
+    "industryId": "tourism",
+    "nature": "state"
+  },
+  {
+    "id": "oct",
+    "name": "华侨城集团(OCT)",
+    "groupId": "public",
+    "industryId": "tourism",
+    "nature": "state"
+  },
+  {
+    "id": "cyts",
+    "name": "中青旅",
+    "groupId": "public",
+    "industryId": "tourism",
+    "nature": "unknown"
+  },
+  {
+    "id": "jinjiang",
+    "name": "锦江国际集团",
+    "groupId": "public",
+    "industryId": "tourism",
+    "nature": "state"
+  },
+  {
+    "id": "cctv-cmg",
+    "name": "中央广播电视总台(CMG)/央视网",
+    "groupId": "public",
+    "industryId": "media-gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "peoplesdaily",
+    "name": "人民日报社/人民网",
+    "groupId": "public",
+    "industryId": "media-gaming",
+    "nature": "unknown"
+  },
+  {
+    "id": "xdf",
+    "name": "新东方教育科技集团",
+    "groupId": "public",
+    "industryId": "education",
+    "nature": "unknown"
+  },
+  {
+    "id": "tal",
+    "name": "好未来(学而思)",
+    "groupId": "public",
+    "industryId": "education",
+    "nature": "unknown"
+  },
+  {
+    "id": "china-edu",
+    "name": "中国教育集团(中教控股)",
+    "groupId": "public",
+    "industryId": "education",
+    "nature": "unknown"
+  },
+  {
+    "id": "offcn",
+    "name": "中公教育",
+    "groupId": "public",
+    "industryId": "education",
+    "nature": "unknown"
+  },
+  {
+    "id": "moutai",
+    "name": "贵州茅台(茅台集团)",
+    "groupId": "consumer",
+    "industryId": "liquor",
+    "nature": "unknown"
+  },
+  {
+    "id": "wuliangye",
+    "name": "五粮液(集团)",
+    "groupId": "consumer",
+    "industryId": "liquor",
+    "nature": "unknown"
+  },
+  {
+    "id": "fenjiu",
+    "name": "汾酒集团",
+    "groupId": "consumer",
+    "industryId": "liquor",
+    "nature": "unknown"
+  },
+  {
+    "id": "luzhoulaojiao",
+    "name": "泸州老窖(集团)",
+    "groupId": "consumer",
+    "industryId": "liquor",
+    "nature": "unknown"
+  },
+  {
+    "id": "jinshiyuan",
+    "name": "今世缘",
+    "groupId": "consumer",
+    "industryId": "liquor",
+    "nature": "unknown"
+  },
+  {
+    "id": "feihe",
+    "name": "中国飞鹤",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "haday",
+    "name": "海天味业",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "mixue",
+    "name": "蜜雪集团(蜜雪冰城)",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "genki-forest",
+    "name": "元气森林",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
+    "nature": "unknown"
+  },
+  {
+    "id": "midea",
+    "name": "美的集团",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "unknown"
+  },
+  {
+    "id": "gree",
+    "name": "格力电器",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "unknown"
+  },
+  {
+    "id": "haier",
+    "name": "海尔集团(海尔智家)",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "unknown"
+  },
+  {
+    "id": "tcl",
+    "name": "TCL(实业+科技+华星)",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "unknown"
+  },
+  {
+    "id": "hisense",
+    "name": "海信集团",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "unknown"
+  },
+  {
+    "id": "skyworth",
+    "name": "创维集团",
+    "groupId": "consumer",
+    "industryId": "home-appliance",
+    "nature": "state"
+  },
+  {
+    "id": "anta",
+    "name": "安踏集团",
+    "groupId": "consumer",
+    "industryId": "sportswear-fashion",
+    "nature": "unknown"
+  },
+  {
+    "id": "lining",
+    "name": "李宁",
+    "groupId": "consumer",
+    "industryId": "sportswear-fashion",
+    "nature": "unknown"
+  },
+  {
+    "id": "freshippo",
+    "name": "盒马",
+    "groupId": "consumer",
+    "industryId": "retail-catering",
+    "nature": "unknown"
+  },
+  {
+    "id": "sams-walmart",
+    "name": "山姆会员商店(沃尔玛中国)",
+    "groupId": "consumer",
+    "industryId": "retail-catering",
+    "nature": "unknown"
+  },
+  {
+    "id": "haidilao",
+    "name": "海底捞",
+    "groupId": "consumer",
+    "industryId": "retail-catering",
+    "nature": "unknown"
+  },
+  {
+    "id": "yonghui",
+    "name": "永辉超市",
+    "groupId": "consumer",
+    "industryId": "retail-catering",
+    "nature": "unknown"
+  },
+  {
+    "id": "chery",
+    "name": "奇瑞集团",
+    "groupId": "manufacturing",
+    "industryId": "oem-traditional",
+    "nature": "unknown"
+  },
+  {
+    "id": "saic",
+    "name": "上汽集团",
+    "groupId": "manufacturing",
+    "industryId": "oem-traditional",
+    "nature": "state"
+  },
+  {
+    "id": "faw",
+    "name": "中国一汽",
+    "groupId": "manufacturing",
+    "industryId": "oem-traditional",
+    "nature": "foreign"
+  },
+  {
+    "id": "dongfeng",
+    "name": "东风汽车集团",
+    "groupId": "manufacturing",
+    "industryId": "oem-traditional",
+    "nature": "state"
+  },
+  {
+    "id": "gac",
+    "name": "广汽集团",
+    "groupId": "manufacturing",
+    "industryId": "oem-traditional",
+    "nature": "state"
+  },
+  {
+    "id": "nio",
+    "name": "蔚来(NIO)",
+    "groupId": "manufacturing",
+    "industryId": "ev-startup",
+    "nature": "unknown"
+  },
+  {
+    "id": "leapmotor",
+    "name": "零跑汽车",
+    "groupId": "manufacturing",
+    "industryId": "ev-startup",
+    "nature": "foreign"
+  },
+  {
+    "id": "seres",
+    "name": "赛力斯集团",
+    "groupId": "manufacturing",
+    "industryId": "ev-startup",
+    "nature": "unknown"
+  },
+  {
+    "id": "xiaomi-ev",
+    "name": "小米汽车",
+    "groupId": "manufacturing",
+    "industryId": "ev-startup",
+    "nature": "unknown"
+  },
+  {
+    "id": "huawei-car-bu",
+    "name": "华为智能汽车解决方案BU(车BU/引望)",
+    "groupId": "manufacturing",
+    "industryId": "auto-tech",
+    "nature": "foreign"
+  },
+  {
+    "id": "uaes",
+    "name": "联合汽车电子(UAES)",
+    "groupId": "manufacturing",
+    "industryId": "auto-tech",
+    "nature": "foreign"
+  },
+  {
+    "id": "bosch-china",
+    "name": "博世中国(Bosch)",
+    "groupId": "manufacturing",
+    "industryId": "auto-tech",
+    "nature": "foreign"
+  },
+  {
+    "id": "cscec",
+    "name": "中国建筑集团(CSCEC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "crec",
+    "name": "中国中铁(CREC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "crcc",
+    "name": "中国铁建(CRCC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "ccc",
+    "name": "中交集团(CCCC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "ceec",
+    "name": "中国能建(CEEC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "state"
+  },
+  {
+    "id": "powerchina",
+    "name": "中国电建(POWERCHINA)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "mcc",
+    "name": "中国中冶(MCC)/中国五矿",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "ccec",
+    "name": "中国化学(CNCEC)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "unknown"
+  },
+  {
+    "id": "crccg",
+    "name": "中国中铁二院(中铁设计咨询集团)",
+    "groupId": "infrastructure",
+    "industryId": "construction-soe",
+    "nature": "state"
+  },
+  {
+    "id": "poly",
+    "name": "保利发展控股",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "unknown"
+  },
+  {
+    "id": "crland",
+    "name": "华润置地",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "state"
+  },
+  {
+    "id": "col",
+    "name": "中海地产(中国海外集团)",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "unknown"
+  },
+  {
+    "id": "cmsk",
+    "name": "招商蛇口",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "state"
+  },
+  {
+    "id": "longfor",
+    "name": "龙湖集团",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "private"
+  },
+  {
+    "id": "greentown",
+    "name": "绿城中国",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "unknown"
+  },
+  {
+    "id": "cifi",
+    "name": "建发房产",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "unknown"
+  },
+  {
+    "id": "yuexiu",
+    "name": "越秀地产",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "state"
+  },
+  {
+    "id": "bgy",
+    "name": "碧桂园",
+    "groupId": "infrastructure",
+    "industryId": "real-estate",
+    "nature": "unknown"
+  },
+  {
+    "id": "vanke-service",
+    "name": "万物云(原万科物业)",
+    "groupId": "infrastructure",
+    "industryId": "property-service",
+    "nature": "unknown"
+  },
+  {
+    "id": "greentown-mgmt",
+    "name": "绿城管理",
+    "groupId": "infrastructure",
+    "industryId": "property-service",
+    "nature": "unknown"
+  },
+  {
+    "id": "poly-property",
+    "name": "保利物业",
+    "groupId": "infrastructure",
+    "industryId": "property-service",
+    "nature": "state"
+  },
+  {
+    "id": "caup",
+    "name": "中国城市规划设计研究院(中规院)",
+    "groupId": "infrastructure",
+    "industryId": "planning-design",
+    "nature": "unknown"
+  },
+  {
+    "id": "cced",
+    "name": "中国电建集团西北勘测设计研究院",
+    "groupId": "infrastructure",
+    "industryId": "planning-design",
+    "nature": "unknown"
+  },
+  {
+    "id": "bjidi",
+    "name": "北京市建筑设计研究院(BIAD)",
+    "groupId": "infrastructure",
+    "industryId": "planning-design",
+    "nature": "state"
+  },
+  {
+    "id": "avic-cac",
+    "name": "航空工业成飞(歼20摇篮)",
+    "groupId": "manufacturing",
+    "industryId": "aviation-fighter",
+    "nature": "unknown"
+  },
+  {
+    "id": "avic-sac",
+    "name": "航空工业沈飞(中国战机第一股)",
+    "groupId": "manufacturing",
+    "industryId": "aviation-fighter",
+    "nature": "unknown"
+  },
+  {
+    "id": "avic-xac",
+    "name": "航空工业西飞(大国鲲鹏/运20)",
+    "groupId": "manufacturing",
+    "industryId": "aviation-transport",
+    "nature": "unknown"
+  },
+  {
+    "id": "cssc-group",
+    "name": "中国船舶集团(CSSC)总部及院所",
+    "groupId": "manufacturing",
+    "industryId": "shipbuilding",
+    "nature": "unknown"
+  },
+  {
+    "id": "cssc-jiangnan",
+    "name": "江南造船(第一军工造船企业)",
+    "groupId": "manufacturing",
+    "industryId": "shipbuilding",
+    "nature": "unknown"
+  },
+  {
+    "id": "cssc-701",
+    "name": "中船第七〇一研究所(战舰摇篮)",
+    "groupId": "manufacturing",
+    "industryId": "shipbuilding",
+    "nature": "unknown"
+  },
+  {
+    "id": "cetc",
+    "name": "中国电科(CETC, 军工电子国家队)",
+    "groupId": "manufacturing",
+    "industryId": "defense-electronics",
+    "nature": "state"
+  },
+  {
+    "id": "noric-csgc",
+    "name": "兵器工业集团(北方工业)+兵器装备集团(南方装备)",
+    "groupId": "manufacturing",
+    "industryId": "ordnance-ground",
+    "nature": "state"
+  },
+  {
+    "id": "cgn",
+    "name": "中国广核集团(CGN)",
+    "groupId": "manufacturing",
+    "industryId": "nuclear-energy",
+    "nature": "unknown"
+  }
+]

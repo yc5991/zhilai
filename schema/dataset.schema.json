@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jiaqing.fun/career-map/schema/dataset.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "groups", "industries", "organizations", "companies"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "projectTitle",
+        "datasetVersion",
+        "frameworkOnly",
+        "defaultEdition",
+        "defaultSeason",
+        "editions",
+        "staleAfterDays",
+        "updatedAt"
+      ],
+      "properties": {
+        "projectTitle": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "datasetVersion": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "frameworkOnly": {
+          "type": "boolean"
+        },
+        "defaultEdition": {
+          "type": "string",
+          "pattern": "^20\\d{2}$"
+        },
+        "defaultSeason": {
+          "enum": ["autumn", "spring", "year-round"]
+        },
+        "editions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^20\\d{2}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "staleAfterDays": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "updatedAt": {
+          "type": ["string", "null"],
+          "format": "date"
+        }
+      }
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "groupId", "name", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "groupId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "outlook": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["summary", "sources", "verifiedAt"],
+            "properties": {
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["title", "url", "sourceType", "publishedAt"],
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "https-public"
+                    },
+                    "sourceType": {
+                      "enum": [
+                        "official-site",
+                        "official-account",
+                        "aggregator",
+                        "manual"
+                      ]
+                    },
+                    "publishedAt": {
+                      "type": ["string", "null"],
+                      "format": "date"
+                    }
+                  }
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "verifiedAt": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "organizations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "groupId", "industryId", "nature"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "groupId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "industryId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "nature": {
+            "enum": [
+              "private",
+              "state",
+              "foreign",
+              "public",
+              "other",
+              "unknown"
+            ]
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "companies": {
+      "type": "array",
+      "items": {
+        "$ref": "https://jiaqing.fun/career-map/schema/company.schema.json"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  }
+}

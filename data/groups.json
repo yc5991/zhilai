@@ -1,0 +1,37 @@
+[
+  {
+    "id": "technology",
+    "name": "科技互联网",
+    "description": "互联网平台、人工智能、软件服务、半导体、通信电子与游戏内容"
+  },
+  {
+    "id": "manufacturing",
+    "name": "制造与硬科技",
+    "description": "新能源汽车、机器人、智能驾驶、锂电储能、光伏风电、装备与军工航天"
+  },
+  {
+    "id": "energy",
+    "name": "能源化工与资源",
+    "description": "石油煤炭天然气、化工新材料、矿业冶金、电力公用事业与环保"
+  },
+  {
+    "id": "finance",
+    "name": "金融商贸物流",
+    "description": "银行、证券基金、保险信托、商贸物流与跨境电商"
+  },
+  {
+    "id": "consumer",
+    "name": "消费医药与农业",
+    "description": "快消零售、医药生物、食品饮料乳业与农业种业"
+  },
+  {
+    "id": "public",
+    "name": "公共服务与文化传媒",
+    "description": "铁路航空机场、文旅酒店、传媒内容与教育培训"
+  },
+  {
+    "id": "infrastructure",
+    "name": "基建与地产",
+    "description": "建筑设计、房地产开发、物业服务与基础设施施工"
+  }
+]

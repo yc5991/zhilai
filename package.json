@@ -1,0 +1,42 @@
+{
+  "name": "zhilai",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "import:source": "node scripts/import-source.mjs --source",
+    "import:research": "node scripts/merge-research.mjs",
+    "release:candidate": "npm test && node scripts/prepare-release.mjs --preview",
+    "release:public": "npm test && node scripts/prepare-release.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  },
+  "description": "职来，面向大学生的全年求职工具，按届别、行业和城市筛选校招与实习",
+  "homepage": "https://jiaqing.fun/career-come/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yc5991/zhilai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yc5991/zhilai/issues"
+  },
+  "license": "MIT",
+  "author": "orange (yc5991)",
+  "keywords": [
+    "校招",
+    "秋招",
+    "求职",
+    "开源",
+    "campus-recruitment",
+    "jobs",
+    "career"
+  ]
+}

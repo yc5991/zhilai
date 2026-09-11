@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="职来，面向大学生的求职工具。按届别、行业和城市寻找校招与实习，核对招聘条件和官方来源"
+    />
+    <title>职来 · 大学生求职工具</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23000000' stroke='%23f5f7ff' stroke-width='1.6'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f0873e' stroke-width='1.2' opacity='0.85'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23a8b4ff' stroke-width='0.8' opacity='0.45'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 字体异步加载：拿不到也不会卡住首屏，先用系统字体显示 -->
+    <link
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+    <script>
+      // 看门狗：脚本没跑起来或数据迟迟不来时，给出手动重试入口
+      (function () {
+        function fail(message) {
+          var status = document.getElementById("loadStatus");
+          if (status && !window.__zhilaiDone) {
+            status.textContent = message;
+            status.hidden = false;
+          }
+          var box = document.getElementById("loadError");
+          if (box) box.hidden = false;
+        }
+        window.__zhilaiWatchdog = setTimeout(function () {
+          if (!window.__zhilaiDone) fail("加载时间太长，请点“重新读取”，或刷新页面重试");
+        }, 9000);
+        window.addEventListener("error", function (event) {
+          if (event && event.target && event.target.tagName === "SCRIPT") {
+            clearTimeout(window.__zhilaiWatchdog);
+            fail("页面脚本没有加载成功，请刷新重试");
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body>
+    <script>
+      try {
+        var stored = localStorage.getItem("orange_home_theme");
+        var light = stored
+          ? stored === "light"
+          : window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+        if (light) document.body.classList.add("light");
+      } catch (e) {}
+    </script>
+    <div class="space-field" aria-hidden="true"></div>
+    <div class="space-noise" aria-hidden="true"></div>
+    <a class="skip-link" href="#opportunities">跳到机会清单</a>
+    <header class="app-header">
+      <div class="header-inner">
+        <a class="brand" href="#main" aria-label="职来首页">
+          <span class="logo-mark logo-mark--dark" aria-hidden="true"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+              <defs>
+                <linearGradient id="accD" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f0873e" />
+                  <stop offset="0.5" stop-color="#e8ecff" />
+                  <stop offset="1" stop-color="#6b7cff" />
+                </linearGradient>
+              </defs>
+              <ellipse
+                cx="14"
+                cy="14"
+                rx="11.5"
+                ry="4.6"
+                transform="rotate(-20 14 14)"
+                fill="none"
+                stroke="url(#accD)"
+                stroke-width="2.6"
+              />
+              <circle cx="14" cy="14" r="5.4" fill="#050507" stroke="rgba(255,255,255,0.45)" stroke-width="1" /></svg
+          ></span>
+          <span class="logo-mark logo-mark--light" aria-hidden="true"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" fill="none">
+              <ellipse
+                cx="14"
+                cy="14"
+                rx="11.5"
+                ry="4.6"
+                transform="rotate(-20 14 14)"
+                stroke="#111111"
+                stroke-width="2.6"
+              />
+              <circle cx="14" cy="14" r="5.4" fill="#ffffff" stroke="#111111" stroke-width="1.1" /></svg
+          ></span>
+          <span class="brand-word">职来</span>
+          <span class="brand-tag">大学生求职工具</span>
+        </a>
+        <div class="nav-right">
+          <span class="nav-status"
+            ><span class="live-dot" aria-hidden="true"></span>Career Come</span
+          >
+          <nav class="nav-links" aria-label="主要导航">
+            <a href="#opportunities">找机会</a>
+            <a href="#guide">行业指南</a>
+            <a href="#calendar">招聘日历</a>
+            <button class="theme-btn" id="themeBtn" type="button" aria-label="切换亮色或暗色">
+              <span class="hole-i hole-i--dark" aria-hidden="true"
+                ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+                  <defs>
+                    <linearGradient id="accT" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#f0873e" />
+                      <stop offset="0.5" stop-color="#e8ecff" />
+                      <stop offset="1" stop-color="#6b7cff" />
+                    </linearGradient>
+                  </defs>
+                  <ellipse
+                    cx="14"
+                    cy="14"
+                    rx="11"
+                    ry="4.4"
+                    transform="rotate(-20 14 14)"
+                    fill="none"
+                    stroke="url(#accT)"
+                    stroke-width="3.2"
+                  />
+                  <circle cx="14" cy="14" r="5.2" fill="#050507" stroke="rgba(255,255,255,0.5)" stroke-width="1.2" /></svg
+              ></span>
+              <span class="hole-i hole-i--light" aria-hidden="true"
+                ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" fill="none">
+                  <ellipse
+                    cx="14"
+                    cy="14"
+                    rx="11.2"
+                    ry="4.5"
+                    transform="rotate(-20 14 14)"
+                    stroke="#111111"
+                    stroke-width="2.8"
+                  />
+                  <circle cx="14" cy="14" r="5.2" fill="#ffffff" stroke="#111111" stroke-width="1.1" /></svg
+              ></span>
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="container">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <h1 id="intro-title">
+            <span class="line">你的下一站，</span>
+            <span class="line"><em>从这里开始。</em></span>
+          </h1>
+        </div>
+        <aside class="data-note" aria-label="数据更新时间">
+          <strong id="dataUpdated">正在读取数据</strong>
+        </aside>
+      </section>
+      <section id="opportunities" aria-labelledby="opportunities-title">
+        <div class="section-heading">
+          <h2 id="opportunities-title">找机会</h2>
+        </div>
+        <div id="loadStatus" class="notice" role="status" aria-live="polite">
+          正在读取招聘清单…
+        </div>
+        <div id="loadError" class="notice error" role="alert" hidden>
+          <div>
+            <strong>清单暂时没有加载成功</strong>
+            <p>请检查网络后重试，已选条件会保留</p>
+          </div>
+          <button id="retry" type="button">重新读取</button>
+        </div>
+        <form
+          id="filters"
+          class="filter-panel"
+          role="search"
+          aria-label="搜索招聘机会"
+        >
+          <fieldset id="filterFields" disabled>
+            <legend class="sr-only">招聘筛选条件</legend>
+            <div id="seasonTabs" class="season-tabs" aria-label="招聘季"></div>
+            <div class="primary-filters">
+              <label class="search-field"
+                >搜索企业或岗位<input
+                  type="search"
+                  id="q"
+                  name="q"
+                  maxlength="200"
+                  placeholder="企业、岗位、专业关键词"
+                  autocomplete="off"
+              /></label>
+              <label
+                >毕业届别<select id="edition" name="edition"></select
+              ></label>
+              <label>岗位性质<select id="type" name="type"></select></label>
+              <label>工作城市<select id="city" name="city"></select></label>
+            </div>
+            <div class="filter-bottom">
+              <details id="moreFilters">
+                <summary>更多筛选 <span id="advancedCount"></span></summary>
+                <div class="advanced-grid">
+                  <label
+                    >行业大类<select id="group" name="group"></select
+                  ></label>
+                  <label
+                    >细分行业<select id="industry" name="industry"></select
+                  ></label>
+                  <label
+                    >企业性质<select id="nature" name="nature"></select
+                  ></label>
+                  <label
+                    >实习转正<select id="conversion" name="conversion"></select
+                  ></label>
+                  <label
+                    >招聘状态<select id="status" name="status"></select
+                  ></label>
+                </div>
+              </details>
+              <button id="reset" class="text-button" type="button">
+                清空筛选
+              </button>
+            </div>
+          </fieldset>
+        </form>
+        <div class="results-bar">
+          <div id="resultCount" role="status" aria-live="polite">等待清单</div>
+          <label class="sort-label"
+            >排序<select id="sort" aria-label="结果排序" disabled></select
+          ></label>
+        </div>
+        <div id="emptyState" class="empty-state" hidden>
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M14 10h26l10 10v34H14zM39 10v12h11M23 32h18M23 41h12" />
+            <circle cx="44" cy="46" r="10" />
+            <path d="m51 53 7 7" />
+          </svg>
+          <h3 id="emptyTitle"></h3>
+          <p id="emptyMessage"></p>
+          <button type="button" id="emptyReset" hidden>查看全部机会</button>
+        </div>
+        <div id="results"></div>
+        <nav id="pagination" class="pagination" aria-label="清单分页" hidden>
+          <button type="button" id="previous">上一页</button
+          ><span id="pageLabel"></span
+          ><button type="button" id="next">下一页</button>
+        </nav>
+      </section>
+      <div class="secondary-sections">
+        <section id="guide" aria-labelledby="guide-title">
+          <div class="section-heading">
+            <h2 id="guide-title">行业指南</h2>
+          </div>
+          <div id="industryGuide" class="guide-list"></div>
+        </section>
+        <section id="calendar" aria-labelledby="calendar-title">
+          <div class="section-heading">
+            <h2 id="calendar-title">招聘日历</h2>
+            <div class="calendar-nav">
+              <button type="button" id="prevDay" class="calendar-step" aria-label="前一天">‹</button>
+              <label class="sr-only" for="calendarDate">选择日期</label>
+              <input type="date" id="calendarDate" aria-label="选择日期" />
+              <button type="button" id="nextDay" class="calendar-step" aria-label="后一天">›</button>
+              <button type="button" id="todayDay" class="text-button">今天</button>
+            </div>
+          </div>
+          <p id="calendarSummary" class="calendar-summary"></p>
+          <ol id="calendarEvents" class="calendar-events"></ol>
+        </section>
+      </div>
+      <footer>
+        <p>职来 · 让每一次投递都有依据</p>
+      </footer>
+    </main>
+    <dialog id="batchDialog" aria-labelledby="detailTitle">
+      <div class="dialog-header">
+        <span>招聘批次详情</span
+        ><button
+          type="button"
+          id="closeDialog"
+          aria-label="关闭招聘详情"
+          autofocus
+        >
+          关闭 ×
+        </button>
+      </div>
+      <div id="detailContent"></div>
+    </dialog>
+    <noscript
+      ><p class="notice">
+        请启用 JavaScript 以查看招聘清单与筛选功能
+      </p></noscript
+    >
+    <script>
+      (function () {
+        var btn = document.getElementById("themeBtn");
+        var meta = document.querySelector('meta[name="theme-color"]');
+        function apply(light) {
+          document.body.classList.toggle("light", light);
+          if (meta) meta.setAttribute("content", light ? "#f7f7f4" : "#000000");
+          if (btn)
+            btn.setAttribute("aria-label", light ? "切换到暗色" : "切换到亮色");
+          try {
+            localStorage.setItem("orange_home_theme", light ? "light" : "dark");
+          } catch (e) {}
+        }
+        if (btn)
+          btn.addEventListener("click", function () {
+            apply(!document.body.classList.contains("light"));
+          });
+        apply(document.body.classList.contains("light"));
+      })();
+    </script>
+  </body>
+</html>

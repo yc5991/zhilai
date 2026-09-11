@@ -1,0 +1,14 @@
+{
+  "projectTitle": "职来",
+  "datasetVersion": "0.3.0",
+  "frameworkOnly": false,
+  "defaultEdition": "2027",
+  "defaultSeason": "autumn",
+  "editions": [
+    "2026",
+    "2027",
+    "2028"
+  ],
+  "staleAfterDays": 7,
+  "updatedAt": "2026-09-11"
+}

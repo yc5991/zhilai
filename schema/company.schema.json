@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jiaqing.fun/career-map/schema/company.schema.json",
+  "title": "招聘批次",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "organizationId",
+    "batchName",
+    "season",
+    "employmentType",
+    "conversion",
+    "editions",
+    "positions",
+    "locations",
+    "majors",
+    "sourceStatus",
+    "sources",
+    "verifiedAt",
+    "startDate",
+    "deadline"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "organizationId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "batchName": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "season": {
+      "enum": ["autumn", "spring", "year-round"]
+    },
+    "employmentType": {
+      "enum": ["graduate", "internship"]
+    },
+    "conversion": {
+      "enum": ["yes", "no", "unknown"]
+    },
+    "editions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?:20\\d{2}|unrestricted)$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "startText": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "majors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "education": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "graduationWindow": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "applyUrl": {
+      "type": ["string", "null"],
+      "format": "https-public"
+    },
+    "announcementUrl": {
+      "type": ["string", "null"],
+      "format": "https-public"
+    },
+    "startDate": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "deadline": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "deadlineText": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "sourceStatus": {
+      "enum": ["open", "upcoming", "rolling", "closed", "unverified"]
+    },
+    "process": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "applicationLimit": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url", "sourceType", "publishedAt"],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "format": "https-public"
+          },
+          "sourceType": {
+            "enum": [
+              "official-site",
+              "official-account",
+              "aggregator",
+              "manual"
+            ]
+          },
+          "publishedAt": {
+            "type": ["string", "null"],
+            "format": "date"
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "verifiedAt": {
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "salaryBand": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "priority": {
+      "enum": ["sprint", "match", "backup", "unknown"]
+    },
+    "boom": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 5
+    }
+  }
+}

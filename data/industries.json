@@ -1,0 +1,500 @@
+[
+  {
+    "id": "internet",
+    "groupId": "technology",
+    "name": "互联网/软件信息服务",
+    "description": "互联网/软件信息服务：14 家企业，岗位以 产品、算法、后端 为主，城市集中在 北京、上海、深圳，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "ai-llm",
+    "groupId": "technology",
+    "name": "人工智能/大模型",
+    "description": "人工智能/大模型：9 家企业，岗位以 产品、AI Infra、算法 为主，城市集中在 北京、上海、成都，网申启动集中在 6 月。"
+  },
+  {
+    "id": "semiconductor",
+    "groupId": "technology",
+    "name": "半导体/集成电路",
+    "description": "半导体/集成电路：18 家企业，岗位以 软件、工艺、技术支持 为主，城市集中在 上海、北京、深圳，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "consumer-electronics",
+    "groupId": "technology",
+    "name": "通信电子/消费电子",
+    "description": "通信电子/消费电子：12 家企业，岗位以 设计类、算法、芯片类 为主，城市集中在 深圳、上海、南京，网申启动集中在 8 月、6 月。"
+  },
+  {
+    "id": "gaming",
+    "groupId": "technology",
+    "name": "游戏/数字内容",
+    "description": "游戏/数字内容：7 家企业，岗位以 美术、游戏程序、策划 为主，城市集中在 上海、北京、广州，网申启动集中在 7 月、8 月。"
+  },
+  {
+    "id": "aviation-civil",
+    "groupId": "public",
+    "name": "航空客运与机场集团",
+    "description": "航空客运与机场集团：4 家企业，岗位以 机务维修、飞行技术、职能管理 为主，城市集中在 北京、上海、广州。"
+  },
+  {
+    "id": "shipping-port",
+    "groupId": "public",
+    "name": "航运/港口枢纽",
+    "description": "航运/港口枢纽：2 家企业，岗位以 港口运营管理、工程技术、海上船员 为主，城市集中在 上海、北京、广州。"
+  },
+  {
+    "id": "logistics-express",
+    "groupId": "finance",
+    "name": "快递物流与供应链",
+    "description": "快递物流与供应链：4 家企业，岗位以 博士专项、财务/人力资源储备、产品类 为主，城市集中在 全国、杭州、上海，网申启动集中在 8 月。"
+  },
+  {
+    "id": "media-publishing",
+    "groupId": "public",
+    "name": "传媒出版与文创游戏·新华通讯社",
+    "description": "传媒出版与文创游戏·新华通讯社：2 家企业，岗位以 国际传播、技术、经营管理 为主，城市集中在 北京、海外。"
+  },
+  {
+    "id": "gaming-creative",
+    "groupId": "technology",
+    "name": "传媒出版与文创游戏·米哈游",
+    "description": "传媒出版与文创游戏·米哈游：2 家企业，岗位以 测试/数据/运维、产品/游戏策划、产品策划 为主，城市集中在 上海、北京，网申启动集中在 8 月。"
+  },
+  {
+    "id": "environmental",
+    "groupId": "energy",
+    "name": "环保水务与现代农业·中国光大环境",
+    "description": "环保水务与现代农业·中国光大环境：1 家企业，岗位以 安全环境管理、风险内控、工程技术 为主，城市集中在 海外、全国、深圳。"
+  },
+  {
+    "id": "agriculture-seed",
+    "groupId": "consumer",
+    "name": "环保水务与现代农业·隆平高科",
+    "description": "环保水务与现代农业·隆平高科：2 家企业，岗位以 供应链、生产技术类、市场销售 为主，城市集中在 北京、南通、上海。"
+  },
+  {
+    "id": "ai-bigdata",
+    "groupId": "technology",
+    "name": "AI/算法/大模型",
+    "description": "AI/算法/大模型：7 家企业，岗位以 算法、AI Infra、测试类 为主，城市集中在 北京、上海、深圳，网申启动集中在 9 月。"
+  },
+  {
+    "id": "cloud-security",
+    "groupId": "technology",
+    "name": "云计算/网络安全",
+    "description": "云计算/网络安全：6 家企业，岗位以 安全产品研发、安全服务、安全研究 为主，城市集中在 北京、深圳、成都，网申启动集中在 8 月。"
+  },
+  {
+    "id": "consumer-internet",
+    "groupId": "technology",
+    "name": "消费互联网/内容社交",
+    "description": "消费互联网/内容社交：6 家企业，岗位以 产品、算法、运营 为主，城市集中在 上海、北京、深圳，网申启动集中在 8 月。"
+  },
+  {
+    "id": "software-saas",
+    "groupId": "technology",
+    "name": "软件/SaaS/企业服务",
+    "description": "软件/SaaS/企业服务：7 家企业，岗位以 产品、实施顾问、销售 为主，城市集中在 上海、北京、南京，网申启动集中在 8 月。"
+  },
+  {
+    "id": "telecom",
+    "groupId": "technology",
+    "name": "电信/运营商",
+    "description": "电信/运营商：5 家企业，岗位以 大数据、职能、测试开发 为主，城市集中在 全国、北京、成都，网申启动集中在 8 月。"
+  },
+  {
+    "id": "nev",
+    "groupId": "manufacturing",
+    "name": "新能源汽车/整车",
+    "description": "新能源汽车/整车：8 家企业，岗位以 芯片、三电、采购 为主，城市集中在 上海、北京、深圳，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "robotics",
+    "groupId": "manufacturing",
+    "name": "智能机器人/具身智能",
+    "description": "智能机器人/具身智能：14 家企业，岗位以 嵌入式、运动控制、机械 为主，城市集中在 上海、深圳、北京，网申启动集中在 6 月、8 月。"
+  },
+  {
+    "id": "autonomous-driving",
+    "groupId": "manufacturing",
+    "name": "自动驾驶/智能出行",
+    "description": "自动驾驶/智能出行：4 家企业，岗位以 安全工程、编译器、测试 为主，城市集中在 北京、上海、广州。"
+  },
+  {
+    "id": "battery-storage",
+    "groupId": "manufacturing",
+    "name": "锂电/储能/新能源材料",
+    "description": "锂电/储能/新能源材料：5 家企业，岗位以 工艺、质量、电芯研发 为主，城市集中在 成都、常州、厦门，网申启动集中在 8 月。"
+  },
+  {
+    "id": "solar-wind",
+    "groupId": "manufacturing",
+    "name": "光伏/风电/氢能",
+    "description": "光伏/风电/氢能：4 家企业，岗位以 运维、充电设备、储能系统 为主，城市集中在 合肥、北京、西安，网申启动集中在 8 月。"
+  },
+  {
+    "id": "equipment",
+    "groupId": "manufacturing",
+    "name": "高端装备/机械/工控",
+    "description": "高端装备/机械/工控：4 家企业，岗位以 财务金融、电力能源、动力系统研发 为主，城市集中在 成都、广州、西安，网申启动集中在 8 月。"
+  },
+  {
+    "id": "defense-aerospace",
+    "groupId": "manufacturing",
+    "name": "军工航天/船舶/低空经济",
+    "description": "军工航天/船舶/低空经济：6 家企业，岗位以 导弹武器系统、电子信息、CS/AI 为主，城市集中在 北京、西安、全国，网申启动集中在 6 月、7 月。"
+  },
+  {
+    "id": "nev-battery",
+    "groupId": "manufacturing",
+    "name": "新能源整车·电池与零部件",
+    "description": "新能源整车·电池与零部件：8 家企业，岗位以 质量、电芯研发、工艺制造 为主，城市集中在 惠州、南京、常州，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "aerospace",
+    "groupId": "manufacturing",
+    "name": "航空航天/商业航天/低空经济",
+    "description": "航空航天/商业航天/低空经济：8 家企业，岗位以 航电、财务管理、低空研发 为主，城市集中在 北京、成都、上海，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "consumer-hardware",
+    "groupId": "manufacturing",
+    "name": "消费电子/智能硬件",
+    "description": "消费电子/智能硬件：8 家企业，岗位以 结构、嵌入式、安全管理 为主，城市集中在 上海、深圳、北京，网申启动集中在 8 月。"
+  },
+  {
+    "id": "highend-equipment",
+    "groupId": "manufacturing",
+    "name": "高端装备/机床",
+    "description": "高端装备/机床：5 家企业，岗位以 机械设计、电气、电气设计 为主，城市集中在 东莞、重庆、大连，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "rail-transit",
+    "groupId": "manufacturing",
+    "name": "轨道交通装备·核心子系统",
+    "description": "轨道交通装备·核心子系统：6 家企业，岗位以 国际业务、材料/工艺、车辆电气 为主，城市集中在 北京、常州、南京，网申启动集中在 8 月。"
+  },
+  {
+    "id": "auto-parts",
+    "groupId": "manufacturing",
+    "name": "汽车零部件Tier 1",
+    "description": "汽车零部件Tier 1：5 家企业，岗位以 车身结构件研发、电池盒、电池盒/电驱壳体 为主，城市集中在 宁波、上海、重庆。"
+  },
+  {
+    "id": "traditional-energy",
+    "groupId": "energy",
+    "name": "传统能源",
+    "description": "传统能源：6 家企业，岗位以 新能源、职能管理、勘探开发 为主，城市集中在 全国、北京、上海，网申启动集中在 9 月。"
+  },
+  {
+    "id": "chemical",
+    "groupId": "energy",
+    "name": "化工/新材料",
+    "description": "化工/新材料：5 家企业，岗位以 工程、研发、船舶建造 为主，城市集中在 海外、宁波、上海，网申启动集中在 9 月。"
+  },
+  {
+    "id": "mining",
+    "groupId": "energy",
+    "name": "矿业/冶金",
+    "description": "矿业/冶金：7 家企业，岗位以 职能、采矿、产业金融 为主，城市集中在 海外、北京、全国，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "utilities",
+    "groupId": "energy",
+    "name": "电力/公用事业/环保",
+    "description": "电力/公用事业/环保：4 家企业，岗位以 财会类、电气类、法律类 为主，城市集中在 全国、北京、广州。"
+  },
+  {
+    "id": "oil-chem",
+    "groupId": "energy",
+    "name": "油气/石化与锂电化工材料",
+    "description": "油气/石化与锂电化工材料：8 家企业，岗位以 工艺、电气仪表、正极材料研发 为主，城市集中在 北京、宁波、上海，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "power-grid",
+    "groupId": "energy",
+    "name": "电力/电网设备",
+    "description": "电力/电网设备：9 家企业，岗位以 继电保护、氨醇仿真控制研发、成套设备 为主，城市集中在 上海、西安、北京，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "pv-wind-hydrogen",
+    "groupId": "energy",
+    "name": "光伏/风电/储能/氢能",
+    "description": "光伏/风电/储能/氢能：6 家企业，岗位以 工艺、储能、电池/组件研发 为主，城市集中在 上海、全国、北京，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "mining-resources",
+    "groupId": "energy",
+    "name": "煤炭/矿山资源",
+    "description": "煤炭/矿山资源：5 家企业，岗位以 电力、新能源、职能 为主，城市集中在 合肥、济南、全国，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "banking",
+    "groupId": "finance",
+    "name": "银行",
+    "description": "银行：6 家企业，岗位以 管培生、信息科技岗、综合营销岗 为主，城市集中在 全国、北京、福州，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "securities-fund",
+    "groupId": "finance",
+    "name": "证券/基金/资管",
+    "description": "证券/基金/资管：6 家企业，岗位以 信息技术、合规、合规风控 为主，城市集中在 北京、上海、深圳，网申启动集中在 9 月。"
+  },
+  {
+    "id": "insurance-trust",
+    "groupId": "finance",
+    "name": "保险/信托/租赁",
+    "description": "保险/信托/租赁：4 家企业，岗位以 管培生、核保核赔、精算 为主，城市集中在 全国、北京、上海，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "commerce-logistics",
+    "groupId": "finance",
+    "name": "商贸/物流/跨境电商",
+    "description": "商贸/物流/跨境电商：5 家企业，岗位以 供应链解决方案、数据分析、算法 为主，城市集中在 广州、海外、上海，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "securities-ib",
+    "groupId": "finance",
+    "name": "证券/投行/金控",
+    "description": "证券/投行/金控：9 家企业，岗位以 财富管理、金融科技、机构业务 为主，城市集中在 北京、上海、全国，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "bank-fintech",
+    "groupId": "finance",
+    "name": "银行/金融科技",
+    "description": "银行/金融科技：8 家企业，岗位以 算法工程师、运营、保险与金融方向 为主，城市集中在 北京、成都、全国，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "insurance-am",
+    "groupId": "finance",
+    "name": "保险/基金/资管/理财子",
+    "description": "保险/基金/资管/理财子：8 家企业，岗位以 风险管理、科技、科技研发 为主，城市集中在 北京、上海、深圳，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "futures-exchange",
+    "groupId": "finance",
+    "name": "期货/交易所/金融基础设施",
+    "description": "期货/交易所/金融基础设施：5 家企业，岗位以 技术、交易、交易系统研发 为主，城市集中在 上海、深圳、北京，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "accounting-consulting",
+    "groupId": "finance",
+    "name": "会计师事务所/咨询",
+    "description": "会计师事务所/咨询：8 家企业，岗位以 咨询、审计及鉴证、税务 为主，城市集中在 上海、北京、广州，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "trade-supply-chain",
+    "groupId": "finance",
+    "name": "商贸/供应链",
+    "description": "商贸/供应链：5 家企业，岗位以 职能、财务管理、大宗商品供应链 为主，城市集中在 全国、厦门、广州，网申启动集中在 8 月。"
+  },
+  {
+    "id": "innovative-drug",
+    "groupId": "consumer",
+    "name": "创新药/生物制药",
+    "description": "创新药/生物制药：9 家企业，岗位以 临床监查员、临床开发、商业化 为主，城市集中在 上海、北京、深圳，网申启动集中在 9 月、6 月。"
+  },
+  {
+    "id": "cxo",
+    "groupId": "consumer",
+    "name": "CXO医药外包",
+    "description": "CXO医药外包：6 家企业，岗位以 生产技术员、数字化、注册申报 为主，城市集中在 上海、天津、北京，网申启动集中在 9 月、5 月。"
+  },
+  {
+    "id": "medical-device",
+    "groupId": "consumer",
+    "name": "医疗器械/IVD",
+    "description": "医疗器械/IVD：6 家企业，岗位以 生产质量、算法、研发 为主，城市集中在 北京、上海、深圳，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "pharma-commerce",
+    "groupId": "consumer",
+    "name": "医药商业流通/医疗服务",
+    "description": "医药商业流通/医疗服务：4 家企业，岗位以 博士后、管理岗、集团管培生 为主，城市集中在 全国、北京、海外，网申启动集中在 9 月。"
+  },
+  {
+    "id": "tcm-health",
+    "groupId": "consumer",
+    "name": "中药/大健康消费",
+    "description": "中药/大健康消费：3 家企业，岗位以 营销管培生、研发、财务 为主，城市集中在 昆明、全国、深圳，网申启动集中在 8 月、5 月。"
+  },
+  {
+    "id": "mnc-pharma",
+    "groupId": "consumer",
+    "name": "外资药企MNC中国区",
+    "description": "外资药企MNC中国区：2 家企业，岗位以 储备专员计划、管理培训生、实习生计划 为主，城市集中在 北京、全国、上海，网申启动集中在 9 月。"
+  },
+  {
+    "id": "fmcg-retail",
+    "groupId": "consumer",
+    "name": "快消/零售",
+    "description": "快消/零售：6 家企业，岗位以 供应链、财务、研发 为主，城市集中在 北京、上海、广州，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "pharma-biotech",
+    "groupId": "consumer",
+    "name": "医药/生物科技",
+    "description": "医药/生物科技：6 家企业，岗位以 研发、临床开发、商业化 为主，城市集中在 上海、苏州、北京，网申启动集中在 9 月。"
+  },
+  {
+    "id": "food-beverage",
+    "groupId": "consumer",
+    "name": "食品/饮料/乳业",
+    "description": "食品/饮料/乳业：12 家企业，岗位以 供应链、研发、生产管理 为主，城市集中在 全国、杭州、呼和浩特，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "agriculture",
+    "groupId": "consumer",
+    "name": "农业/种业/农资",
+    "description": "农业/种业/农资：4 家企业，岗位以 供应链、管理、海外业务 为主，城市集中在 北京、成都、哈尔滨，网申启动集中在 9 月。"
+  },
+  {
+    "id": "rail-aviation",
+    "groupId": "public",
+    "name": "铁路/航空/机场",
+    "description": "铁路/航空/机场：8 家企业，岗位以 信息技术、乘务、地面服务 为主，城市集中在 北京、上海、全国，网申启动集中在 9 月。"
+  },
+  {
+    "id": "tourism",
+    "groupId": "public",
+    "name": "文旅/酒店/免税",
+    "description": "文旅/酒店/免税：4 家企业，岗位以 财务、法务、数字化 为主，城市集中在 北京、全国、上海，网申启动集中在 9 月。"
+  },
+  {
+    "id": "media-gaming",
+    "groupId": "public",
+    "name": "传媒/游戏/内容",
+    "description": "传媒/游戏/内容：6 家企业，岗位以 运营、财务、产品 为主，城市集中在 北京、上海、广州，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "education",
+    "groupId": "public",
+    "name": "教育/培训",
+    "description": "教育/培训：4 家企业，岗位以 运营类、财务、产研类 为主，城市集中在 全国、北京、广州，网申启动集中在 8 月。"
+  },
+  {
+    "id": "liquor",
+    "groupId": "consumer",
+    "name": "白酒/酒类",
+    "description": "白酒/酒类：5 家企业，岗位以 职能、酿造技术、营销 为主，城市集中在 全国、北京、成都，网申启动集中在 9 月。"
+  },
+  {
+    "id": "home-appliance",
+    "groupId": "consumer",
+    "name": "家电/消费电子",
+    "description": "家电/消费电子：6 家企业，岗位以 财务金融类、信息技术类、研发技术类 为主，城市集中在 深圳、全国、上海，网申启动集中在 8 月。"
+  },
+  {
+    "id": "sportswear-fashion",
+    "groupId": "consumer",
+    "name": "运动服饰/时尚",
+    "description": "运动服饰/时尚：2 家企业，岗位以 供应链、供应链族、零售管理 为主，城市集中在 北京、全国、上海，网申启动集中在 8 月。"
+  },
+  {
+    "id": "retail-catering",
+    "groupId": "consumer",
+    "name": "零售/新零售/餐饮服务",
+    "description": "零售/新零售/餐饮服务：4 家企业，岗位以 门店管培生、职能、采购 为主，城市集中在 全国、北京、成都，网申启动集中在 8 月。"
+  },
+  {
+    "id": "mnc-fmcg",
+    "groupId": "consumer",
+    "name": "外资快消/美妆",
+    "description": "外资快消/美妆：3 家企业，岗位以 财务部、人力资源部、大众化妆品部区域销售管培生 为主，城市集中在 上海、北京、成都，网申启动集中在 9 月。"
+  },
+  {
+    "id": "oem-traditional",
+    "groupId": "manufacturing",
+    "name": "整车央企/地方国企/传统龙头",
+    "description": "整车央企/地方国企/传统龙头：9 家企业，岗位以 设计类、整车研发类、供应链 为主，城市集中在 上海、重庆、海外，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "ev-startup",
+    "groupId": "manufacturing",
+    "name": "智能电动车新势力/跨界造车",
+    "description": "智能电动车新势力/跨界造车：6 家企业，岗位以 整车研发、职能、供应链 为主，城市集中在 上海、北京、杭州，网申启动集中在 8 月、7 月。"
+  },
+  {
+    "id": "auto-tech",
+    "groupId": "manufacturing",
+    "name": "智驾科技/汽车电子/动力电池",
+    "description": "智驾科技/汽车电子/动力电池：7 家企业，岗位以 测试、智能驾驶、智能座舱 为主，城市集中在 上海、北京、深圳，网申启动集中在 8 月。"
+  },
+  {
+    "id": "construction-soe",
+    "groupId": "infrastructure",
+    "name": "建筑工程央企",
+    "description": "建筑工程央企：9 家企业，岗位以 工程技术岗、勘察设计、项目管理 为主，城市集中在 北京、成都、海外，网申启动集中在 9 月、8 月。"
+  },
+  {
+    "id": "real-estate",
+    "groupId": "infrastructure",
+    "name": "房地产开发/城市运营",
+    "description": "房地产开发/城市运营：9 家企业，岗位以 职能、工程管理、商业管理 为主，城市集中在 全国、深圳、北京，网申启动集中在 8 月、9 月。"
+  },
+  {
+    "id": "property-service",
+    "groupId": "infrastructure",
+    "name": "物业服务/城市空间运营",
+    "description": "物业服务/城市空间运营：3 家企业，岗位以 '绿星原力'管培生、客户服务、灵石AI研发 为主，城市集中在 全国、广州、海口。"
+  },
+  {
+    "id": "planning-design",
+    "groupId": "infrastructure",
+    "name": "城市规划/市政设计院",
+    "description": "城市规划/市政设计院：3 家企业，岗位以 城市设计、城乡规划、电力工程 为主，城市集中在 北京、海外、全国，网申启动集中在 9 月。"
+  },
+  {
+    "id": "aerospace-space",
+    "groupId": "manufacturing",
+    "name": "航天系·中国航天科技集团",
+    "description": "航天系·中国航天科技集团：1 家企业，岗位以 电子信息/新材料、固体火箭/固体发动机、商业航天 为主，城市集中在 保定、北京、成都。"
+  },
+  {
+    "id": "aerospace-defense",
+    "groupId": "manufacturing",
+    "name": "航天系·中国航天科工集团",
+    "description": "航天系·中国航天科工集团：1 家企业，岗位以 车辆装备、电子信息/信息安全、飞航导弹 为主，城市集中在 全国。"
+  },
+  {
+    "id": "aerospace-propulsion",
+    "groupId": "manufacturing",
+    "name": "航天系·中国航空发动机集团",
+    "description": "航天系·中国航空发动机集团：1 家企业，岗位以 工艺技术、燃机研发、设计研发 为主，城市集中在 北京、成都、哈尔滨，网申启动集中在 7 月。"
+  },
+  {
+    "id": "aviation-fighter",
+    "groupId": "manufacturing",
+    "name": "航空系·航空工业成飞",
+    "description": "航空系·航空工业成飞：2 家企业，岗位以 博士专投通道、材料、电气/自动化 为主，城市集中在 成都、沈阳，网申启动集中在 8 月。"
+  },
+  {
+    "id": "aviation-transport",
+    "groupId": "manufacturing",
+    "name": "航空系·航空工业西飞",
+    "description": "航空系·航空工业西飞：1 家企业，岗位以 材料类、电子电气类、管理/财会类 为主，城市集中在 西安。"
+  },
+  {
+    "id": "shipbuilding",
+    "groupId": "manufacturing",
+    "name": "船舶系",
+    "description": "船舶系：3 家企业，岗位以 船舶研发设计、船厂工程/制造、工艺技术 为主，城市集中在 上海、武汉、大连，网申启动集中在 9 月。"
+  },
+  {
+    "id": "defense-electronics",
+    "groupId": "manufacturing",
+    "name": "电子/兵器/核工业·中国电科",
+    "description": "电子/兵器/核工业·中国电科：1 家企业，岗位以 电子对抗、光通信、集成电路/半导体 为主，城市集中在 成都、桂林、合肥。"
+  },
+  {
+    "id": "ordnance-ground",
+    "groupId": "manufacturing",
+    "name": "电子/兵器/核工业·兵器工业集团+兵器装备集团",
+    "description": "电子/兵器/核工业·兵器工业集团+兵器装备集团：1 家企业，岗位以 兵器未来科学家、单兵综合系统/20式新枪族、光电信息/北斗 为主，城市集中在 北京、重庆、南京。"
+  },
+  {
+    "id": "nuclear-energy",
+    "groupId": "manufacturing",
+    "name": "电子/兵器/核工业·中国广核集团",
+    "description": "电子/兵器/核工业·中国广核集团：1 家企业，岗位以 产业金融、核电运营/工程、核技术应用 为主，城市集中在 海外、全国、深圳，网申启动集中在 9 月。"
+  }
+]
