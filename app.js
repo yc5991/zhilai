@@ -166,9 +166,13 @@ async function loadData(attempt = 0) {
     const batches = joinBatches(data);
     state.data = data;
     state.batches = batches;
-    state.filters = readFilters(new URLSearchParams(location.search), data);
-    state.page = 1;
     state.day = todayCN();
+    state.filters = readFilters(
+      new URLSearchParams(location.search),
+      data,
+      state.day,
+    );
+    state.page = 1;
     initializeControls();
     render();
     syncUrl(false);
@@ -235,9 +239,42 @@ function initializeControls() {
   fillSelect("status", STATUSES, "全部状态");
   fillSelect("sort", SORTS);
   $("calendarDate").value = state.month;
-  $("dataUpdated").textContent = validDate(data.meta.updatedAt)
-    ? "数据更新 " + formatDate(data.meta.updatedAt)
+  const total = state.batches.length;
+  let staleCount = 0;
+  for (const batch of state.batches)
+    if (
+      statusOf(batch, state.day, data.meta.staleAfterDays).effective === "stale"
+    )
+      staleCount += 1;
+  const updatedAt = validDate(data.meta.updatedAt) ? data.meta.updatedAt : null;
+  const ageDays = updatedAt
+    ? Math.max(
+        0,
+        Math.round(
+          (Date.parse(state.day) - Date.parse(updatedAt)) / 86400000,
+        ),
+      )
+    : 0;
+  $("dataUpdated").textContent = updatedAt
+    ? "数据更新 " +
+      formatDate(updatedAt) +
+      (ageDays ? "（" + ageDays + " 天前）" : "")
     : "尚无正式招聘数据";
+  const notice = $("dataNotice");
+  notice.textContent = total
+    ? "数据截止 " +
+      (updatedAt ? formatDate(updatedAt) : "未说明") +
+      " · 全库 " +
+      total +
+      " 条" +
+      (staleCount ? "，其中 " + staleCount + " 条需重新核验" : "") +
+      (ageDays > data.meta.staleAfterDays
+        ? "；数据已 " +
+          ageDays +
+          " 天未复核，默认一并展示待重新核验的机会，投递前请打开官方公告确认"
+        : "")
+    : "尚未收录正式招聘批次";
+  notice.hidden = !total;
   document.title =
     "职来 · 大学生求职工具" + (data.meta.frameworkOnly ? "（框架预览）" : "");
   renderGuides();
@@ -298,7 +335,9 @@ function render() {
   count.replaceChildren(
     node("span", "共计 "),
     node("strong", companies),
-    node("span", " 家企业"),
+    node("span", " 家企业 / "),
+    node("strong", matching.length),
+    node("span", " 条机会"),
   );
   if (f.status !== "all")
     count.prepend(node("span", STATUSES[f.status] + " · ", "quiet"));
@@ -751,6 +790,7 @@ window.addEventListener("popstate", () => {
     state.filters = readFilters(
       new URLSearchParams(location.search),
       state.data,
+      state.day,
     );
     state.page = 1;
     render();

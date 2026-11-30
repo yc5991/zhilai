@@ -30,7 +30,14 @@ const ENRICH_FILE = path.join(
 let ENRICH = { urls: {}, cities: {}, education: {}, notes: {}, batches: {} };
 try {
   ENRICH = { ...ENRICH, ...JSON.parse(await readFile(ENRICH_FILE, "utf8")) };
-} catch {}
+} catch (error) {
+  // 补充数据读不出来时不能继续导入，否则会悄悄生成缺链接、缺城市的数据
+  if (error.code !== "ENOENT") {
+    console.error("enrichment.json 无法解析，已停止导入：" + error.message);
+    process.exitCode = 1;
+    process.exit();
+  }
+}
 
 const args = process.argv.slice(2);
 const readArg = (name, fallback) => {

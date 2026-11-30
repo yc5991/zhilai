@@ -16,7 +16,14 @@ const clean = (v) => (typeof v === "string" ? v.trim() : "");
 const enrichment = { urls: {}, cities: {}, education: {}, notes: {} };
 try {
   Object.assign(enrichment, JSON.parse(await readFile(TARGET, "utf8")));
-} catch {}
+} catch (error) {
+  // 读不懂旧文件就停止，绝不能把已有的人工补充数据覆盖成只剩本次调研结果
+  if (error.code !== "ENOENT") {
+    console.error("enrichment.json 无法解析，已停止合并：" + error.message);
+    process.exitCode = 1;
+    process.exit();
+  }
+}
 
 const files = (await readdir(RESEARCH).catch(() => [])).filter(
   (f) => /^agent-.*\.json$/.test(f),

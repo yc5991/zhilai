@@ -15,51 +15,23 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- 字体异步加载：拿不到也不会卡住首屏，先用系统字体显示 -->
+    <!-- 字体异步加载：拿不到也不会卡住首屏，先用系统字体显示；由 lib/boot.js 在本地脚本里切换 media，避免内联事件处理器被 CSP 拦截 -->
     <link
+      id="fontStyles"
       rel="stylesheet"
       media="print"
-      onload="this.media='all'"
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="./styles.css" />
     <script type="module" src="./app.js"></script>
-    <script>
-      // 看门狗：脚本没跑起来或数据迟迟不来时，给出手动重试入口
-      (function () {
-        function fail(message) {
-          var status = document.getElementById("loadStatus");
-          if (status && !window.__zhilaiDone) {
-            status.textContent = message;
-            status.hidden = false;
-          }
-          var box = document.getElementById("loadError");
-          if (box) box.hidden = false;
-        }
-        window.__zhilaiWatchdog = setTimeout(function () {
-          if (!window.__zhilaiDone) fail("加载时间太长，请点“重新读取”，或刷新页面重试");
-        }, 9000);
-        window.addEventListener("error", function (event) {
-          if (event && event.target && event.target.tagName === "SCRIPT") {
-            clearTimeout(window.__zhilaiWatchdog);
-            fail("页面脚本没有加载成功，请刷新重试");
-          }
-        }, true);
-      })();
-    </script>
+    <!-- 看门狗：脚本没跑起来或数据迟迟不来时，给出手动重试入口。独立文件，满足 script-src 'self' -->
+    <script src="./lib/watchdog.js"></script>
   </head>
   <body>
-    <script>
-      try {
-        var stored = localStorage.getItem("orange_home_theme");
-        var light = stored
-          ? stored === "light"
-          : window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
-        if (light) document.body.classList.add("light");
-      } catch (e) {}
-    </script>
     <div class="space-field" aria-hidden="true"></div>
     <div class="space-noise" aria-hidden="true"></div>
+    <!-- 主题在首屏尽早应用，避免亮暗色闪烁；逻辑在外部脚本中以满足 script-src 'self' -->
+    <script src="./lib/boot.js"></script>
     <a class="skip-link" href="#opportunities">跳到机会清单</a>
     <header class="app-header">
       <div class="header-inner">
@@ -165,6 +137,7 @@
         <div class="section-heading">
           <h2 id="opportunities-title">找机会</h2>
         </div>
+        <p id="dataNotice" class="data-notice" hidden></p>
         <div id="loadStatus" class="notice" role="status" aria-live="polite">
           正在读取招聘清单…
         </div>
@@ -295,25 +268,5 @@
         请启用 JavaScript 以查看招聘清单与筛选功能
       </p></noscript
     >
-    <script>
-      (function () {
-        var btn = document.getElementById("themeBtn");
-        var meta = document.querySelector('meta[name="theme-color"]');
-        function apply(light) {
-          document.body.classList.toggle("light", light);
-          if (meta) meta.setAttribute("content", light ? "#f7f7f4" : "#000000");
-          if (btn)
-            btn.setAttribute("aria-label", light ? "切换到暗色" : "切换到亮色");
-          try {
-            localStorage.setItem("orange_home_theme", light ? "light" : "dark");
-          } catch (e) {}
-        }
-        if (btn)
-          btn.addEventListener("click", function () {
-            apply(!document.body.classList.contains("light"));
-          });
-        apply(document.body.classList.contains("light"));
-      })();
-    </script>
   </body>
 </html>

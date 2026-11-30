@@ -479,6 +479,17 @@ body.light .intro h1 em {
   font-size: 0.95rem;
   color: var(--text);
 }
+.data-notice {
+  margin: 0 0 16px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent-ink);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-soft);
+}
 .section-heading {
   display: flex;
   align-items: flex-end;

@@ -9,6 +9,7 @@ import {
   statusOf,
   joinBatches,
   defaultFilters,
+  defaultStatus,
   readFilters,
   writeFilters,
   matches,
@@ -64,15 +65,42 @@ test("Beijing midnight and inclusive deadline day", () => {
     "closed",
   );
 });
-test("active excludes expired, future, stale and unverified records", () => {
+test("default view keeps active plus stale verified within 14 days", () => {
+  assert.equal(f.status, "live");
+  assert.equal(readFilters(new URLSearchParams(""), data, today).status, "live");
   assert.deepEqual(
     batches.filter((b) => matches(b, f, today, 7)).map((b) => b.id),
-    ["test-active", "test-conversion", "test-rolling"],
+    ["test-active", "test-stale", "test-conversion", "test-rolling"],
   );
+  const older = {
+    ...active,
+    id: "test-old-stale",
+    verifiedAt: new Date(Date.parse(today) - 15 * 86400000)
+      .toISOString()
+      .slice(0, 10),
+  };
+  assert.equal(statusOf(older, today).effective, "stale");
+  assert.equal(matches(older, f, today, 7), false);
   assert.equal(statusOf(batches[1], today).effective, "closed");
   assert.equal(statusOf(batches[2], today).effective, "upcoming");
   assert.equal(statusOf(batches[3], today).effective, "stale");
   assert.equal(statusOf(batches[6], today).effective, "unverified");
+});
+test("default view stays non-empty when every record is stale", () => {
+  const staleOnly = fixture();
+  staleOnly.companies = staleOnly.companies.map((b) => ({
+    ...b,
+    sourceStatus: "open",
+    deadline: null,
+    verifiedAt: "2026-08-01",
+  }));
+  const filters = readFilters(new URLSearchParams(""), staleOnly, today);
+  assert.equal(filters.status, "stale");
+  const visible = staleOnly.companies.filter((b) =>
+    matches(b, filters, today, staleOnly.meta.staleAfterDays),
+  );
+  assert.ok(visible.length > 0);
+  assert.ok(visible.every((b) => statusOf(b, today).effective === "stale"));
 });
 test("unknown deadline is not rolling; scheduled opening requires confirmation", () => {
   assert.equal(
