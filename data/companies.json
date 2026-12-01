@@ -34,7 +34,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://job.bytedance.com/campus",
+    "applyUrl": "https://jobs.bytedance.com/campus/position",
     "announcementUrl": null,
     "startDate": "2026-08-03",
     "startText": null,
@@ -46,12 +46,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://job.bytedance.com/campus",
+        "url": "https://jobs.bytedance.com/campus/position",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -107,7 +107,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -165,7 +165,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -256,7 +256,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://campus.meituan.com/",
+    "applyUrl": "https://zhaopin.meituan.com/",
     "announcementUrl": null,
     "startDate": "2026-08-17",
     "startText": null,
@@ -268,12 +268,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://campus.meituan.com/",
+        "url": "https://zhaopin.meituan.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "22-45 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -327,7 +327,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "6-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -375,7 +375,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "30-60 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -485,7 +485,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -522,7 +522,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://talent.didiglobal.com/campus",
+    "applyUrl": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -534,12 +534,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://talent.didiglobal.com/campus",
+        "url": "https://campus.didiglobal.com/campus_apply/didiglobal/96064#/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-38 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -595,7 +595,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-35 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -651,7 +651,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-45 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -703,7 +703,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -889,24 +889,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://zhipu.jobs.feishu.cn/campus",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://zhipu.jobs.feishu.cn/campus",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "35-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1063,7 +1056,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1155,24 +1148,24 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.kunlun.com/campus",
+    "applyUrl": "https://jobs.kunlun.com/459522/position/list",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
-    "deadline": "2026-09-01",
+    "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "rolling",
+    "sourceStatus": "closed",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.kunlun.com/campus",
+        "url": "https://jobs.kunlun.com/459522/position/list",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "20-45 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -1260,7 +1253,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.smics.com/cn/site/careers",
+    "applyUrl": "https://smics.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": "2026-08-12",
     "startText": null,
@@ -1272,12 +1265,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.smics.com/cn/site/careers",
+        "url": "https://smics.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1371,7 +1364,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.cambricon.com/cn/index.php?m=content&c=index&a=lists&catid=66",
+    "applyUrl": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
     "announcementUrl": null,
     "startDate": "2026-08-05",
     "startText": null,
@@ -1383,12 +1376,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.cambricon.com/cn/index.php?m=content&c=index&a=lists&catid=66",
+        "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "30-55 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1488,7 +1481,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.ymtc.com/cn/careers/",
+    "applyUrl": "https://www.ymtc.com/cn/joinus.html",
     "announcementUrl": null,
     "startDate": "2026-06-29",
     "startText": null,
@@ -1500,7 +1493,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.ymtc.com/cn/careers/",
+        "url": "https://www.ymtc.com/cn/joinus.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -1542,7 +1535,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.huahonggroup.com/",
+    "applyUrl": "https://www.huahong.com.cn/?m=channel&id=50",
     "announcementUrl": null,
     "startDate": "2026-08-27",
     "startText": null,
@@ -1554,7 +1547,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.huahonggroup.com/",
+        "url": "https://www.huahong.com.cn/?m=channel&id=50",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -1597,7 +1590,7 @@
     ],
     "education": "硕士起",
     "graduationWindow": null,
-    "applyUrl": "https://www.naura.com/careers",
+    "applyUrl": "https://career.naura.com/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -1609,12 +1602,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.naura.com/careers",
+        "url": "https://career.naura.com/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -1649,7 +1642,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.amec-inc.com/careers.html",
+    "applyUrl": "https://app.mokahr.com/campus_apply/amec/4362",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -1661,12 +1654,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.amec-inc.com/careers.html",
+        "url": "https://app.mokahr.com/campus_apply/amec/4362",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-13",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -1757,7 +1750,7 @@
     ],
     "education": "硕士起",
     "graduationWindow": null,
-    "applyUrl": "https://www.montage-tech.com/careers",
+    "applyUrl": "https://www.montage-tech.com/cn/Open_Positions",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-06",
@@ -1769,7 +1762,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.montage-tech.com/careers",
+        "url": "https://www.montage-tech.com/cn/Open_Positions",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -1836,7 +1829,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-55 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1893,7 +1886,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-50 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -1955,7 +1948,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-42 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -2020,7 +2013,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-40 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -2078,7 +2071,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-38 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -2114,7 +2107,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://career.honor.com/cn/campus",
+    "applyUrl": "https://www.honor.com/cn/career/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -2126,12 +2119,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://career.honor.com/cn/campus",
+        "url": "https://www.honor.com/cn/career/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-38 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -2244,7 +2237,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -2288,11 +2281,11 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://campus.boe.com",
+    "applyUrl": "https://campus.boe.com/custom/xzzw?hideMenu=1",
     "announcementUrl": null,
     "startDate": "2026-07-02",
     "startText": null,
-    "deadline": "2026-08-14",
+    "deadline": null,
     "deadlineText": null,
     "sourceStatus": "open",
     "process": null,
@@ -2300,12 +2293,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://campus.boe.com",
+        "url": "https://campus.boe.com/custom/xzzw?hideMenu=1",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-25 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -2362,7 +2355,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-32 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -2452,7 +2445,7 @@
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
-    "deadline": null,
+    "deadline": "2026-09-30",
     "deadlineText": null,
     "sourceStatus": "open",
     "process": null,
@@ -2465,7 +2458,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "13-28 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -2524,7 +2517,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-50 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -2579,7 +2572,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-50 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -2638,7 +2631,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-50 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -2725,24 +2718,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.lilith.com/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.lilith.com/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-20",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "20-42 万/年（参考）",
     "priority": "match",
     "boom": 3
@@ -2798,7 +2784,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -2833,24 +2819,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://zhaopin.37.com/",
+    "applyUrl": "https://zhaopin.37.com/index.php?m=Home&c=campus&a=index",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "closed",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://zhaopin.37.com/",
+        "url": "https://zhaopin.37.com/index.php?m=Home&c=campus&a=index",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "15-32 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -2894,24 +2880,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://zhaopin.airchina.com.cn/cn/about_us/recruitment/index.shtml",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(秋招已启动)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://zhaopin.airchina.com.cn/cn/about_us/recruitment/index.shtml",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "8-30 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -3195,7 +3174,7 @@
     "process": null,
     "applicationLimit": null,
     "sources": [],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": null,
     "salaryBand": "8-15 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -3257,7 +3236,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -3364,7 +3343,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -3565,7 +3544,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.lpht.com.cn/joinus.html",
+    "applyUrl": "https://job.lpht.com.cn/job",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(已启动)",
@@ -3577,7 +3556,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.lpht.com.cn/joinus.html",
+        "url": "https://job.lpht.com.cn/job",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -3677,7 +3656,7 @@
     ],
     "education": "硕士起",
     "graduationWindow": null,
-    "applyUrl": "https://hr.arcsoft.com.cn/campus",
+    "applyUrl": "https://career.arcsoft.com.cn/campus/jobs",
     "announcementUrl": null,
     "startDate": "2026-09-02",
     "startText": null,
@@ -3689,12 +3668,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://hr.arcsoft.com.cn/campus",
+        "url": "https://career.arcsoft.com.cn/campus/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-35 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -3835,7 +3814,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.venustech.com.cn/careers",
+    "applyUrl": "https://venustech.zhiye.com/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -3847,7 +3826,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.venustech.com.cn/careers",
+        "url": "https://venustech.zhiye.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -3885,24 +3864,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.nsfocus.com.cn/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.nsfocus.com.cn/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-25",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-25 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -3989,7 +3961,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://jobs.bytedance.com/campus",
+    "applyUrl": "https://jobs.bytedance.com/campus/position",
     "announcementUrl": null,
     "startDate": "2026-08-03",
     "startText": null,
@@ -4001,12 +3973,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://jobs.bytedance.com/campus",
+        "url": "https://jobs.bytedance.com/campus/position",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -4061,7 +4033,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "28-65 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -4096,7 +4068,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.zhipin.com/aboutus/join.html",
+    "applyUrl": "https://www.zhipin.com/campus/",
     "announcementUrl": null,
     "startDate": "2026-08-20",
     "startText": null,
@@ -4108,12 +4080,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.zhipin.com/aboutus/join.html",
+        "url": "https://www.zhipin.com/campus/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-45 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -4148,7 +4120,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://career.sina.com.cn/campus",
+    "applyUrl": "https://career.sina.com.cn/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -4160,7 +4132,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://career.sina.com.cn/campus",
+        "url": "https://career.sina.com.cn/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -4197,7 +4169,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.soulapp.cn/careers",
+    "applyUrl": "https://www.soulapp.cn/career",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -4209,7 +4181,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.soulapp.cn/careers",
+        "url": "https://www.soulapp.cn/career",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -4255,7 +4227,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://campus.neusoft.com",
+    "applyUrl": "https://neusoft-campus.zhiye.com/jobs",
     "announcementUrl": null,
     "startDate": "2026-08-01",
     "startText": null,
@@ -4267,12 +4239,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://campus.neusoft.com",
+        "url": "https://neusoft-campus.zhiye.com/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-20 万/年（参考）",
     "priority": "sprint",
     "boom": 3
@@ -4310,7 +4282,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://job.yonyou.com",
+    "applyUrl": "https://wecruit.hotjob.cn/SU67ac41886202cc7916ae3029/pb/school.html",
     "announcementUrl": null,
     "startDate": "2026-08-27",
     "startText": null,
@@ -4322,12 +4294,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://job.yonyou.com",
+        "url": "https://wecruit.hotjob.cn/SU67ac41886202cc7916ae3029/pb/school.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-25 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -4380,7 +4352,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-35 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -4435,7 +4407,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-25",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-28 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -4488,7 +4460,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-25",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-28 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -4523,7 +4495,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.fanruan.com/careers",
+    "applyUrl": "https://join.fanruan.com/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -4535,7 +4507,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.fanruan.com/careers",
+        "url": "https://join.fanruan.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -4650,7 +4622,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -4691,24 +4663,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://zglt.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": "2026-08-25",
     "startText": null,
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "rolling",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://zglt.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-22 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -4746,7 +4711,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.chinatelecom.com.cn/zp/",
+    "applyUrl": "https://www.chinatelecom.com.cn/ct/zp/168256.html",
     "announcementUrl": null,
     "startDate": "2026-08-26",
     "startText": null,
@@ -4758,12 +4723,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.chinatelecom.com.cn/zp/",
+        "url": "https://www.chinatelecom.com.cn/ct/zp/168256.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -4798,7 +4763,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.chinatowercom.cn",
+    "applyUrl": "https://zhaopin.chinatowercom.cn/recruit/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -4810,7 +4775,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.chinatowercom.cn",
+        "url": "https://zhaopin.chinatowercom.cn/recruit/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -4853,7 +4818,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.fiberhome.com/careers",
+    "applyUrl": "https://www.fiberhome.com/joinus.html",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -4865,7 +4830,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.fiberhome.com/careers",
+        "url": "https://www.fiberhome.com/joinus.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -4931,7 +4896,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://job.byd.com",
+    "applyUrl": "https://job.byd.com/portal/mobile/school-home",
     "announcementUrl": null,
     "startDate": "2026-08-19",
     "startText": null,
@@ -4943,12 +4908,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://job.byd.com",
+        "url": "https://job.byd.com/portal/mobile/school-home",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -5066,7 +5031,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://jobs.lixiang.com",
+    "applyUrl": "https://www.lixiang.com/employ/campus.html?fromJob=1",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-07-28(理想+专项)",
@@ -5078,12 +5043,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://jobs.lixiang.com",
+        "url": "https://www.lixiang.com/employ/campus.html?fromJob=1",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -5147,7 +5112,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -5211,7 +5176,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -5325,7 +5290,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-55 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -5582,7 +5547,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.fftai.com/careers",
+    "applyUrl": "https://app.mokahr.com/campus-recruitment/fftai/147078?locale=zh-CN",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -5594,12 +5559,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.fftai.com/careers",
+        "url": "https://app.mokahr.com/campus-recruitment/fftai/147078?locale=zh-CN",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-40 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -5683,7 +5648,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://job.zoomlion.com/campus",
+    "applyUrl": "https://wecruit.hotjob.cn/SU661f37091eb8053acd6cdf3d/mc/index",
     "announcementUrl": null,
     "startDate": "2026-08-20",
     "startText": null,
@@ -5695,12 +5660,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://job.zoomlion.com/campus",
+        "url": "https://wecruit.hotjob.cn/SU661f37091eb8053acd6cdf3d/mc/index",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-35 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -5751,7 +5716,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -5791,24 +5756,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://momenta.ai/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(秋招批)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://momenta.ai/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "25-100 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -5986,7 +5944,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -6301,7 +6259,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.goldwind.com/careers",
+    "applyUrl": "https://goldwind.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -6313,7 +6271,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.goldwind.com/careers",
+        "url": "https://goldwind.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -6353,7 +6311,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.jinkosolar.com/careers",
+    "applyUrl": "https://app.mokahr.com/campus-recruitment/jinkosolar/41896#/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -6365,7 +6323,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.jinkosolar.com/careers",
+        "url": "https://app.mokahr.com/campus-recruitment/jinkosolar/41896#/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -6577,7 +6535,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://hr.weichai.com",
+    "applyUrl": "https://weichai.zhiye.com/custom/xiaoyuan?hideMenu=1",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-05",
@@ -6589,7 +6547,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://hr.weichai.com",
+        "url": "https://weichai.zhiye.com/custom/xiaoyuan?hideMenu=1",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -6635,7 +6593,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.casic.com.cn",
+    "applyUrl": "https://casicjob.iguopin.com/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09-02(二院秋招正式启动)",
@@ -6647,12 +6605,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.casic.com.cn",
+        "url": "https://casicjob.iguopin.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -6699,7 +6657,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://spacechina.com",
+    "applyUrl": "https://spacechina.iguopin.com/job-campus",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09-01(秋招正式批密集进校)",
@@ -6711,12 +6669,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://spacechina.com",
+        "url": "https://spacechina.iguopin.com/job-campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-45 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -6887,7 +6845,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -6924,7 +6882,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.comac.cc",
+    "applyUrl": "https://zhaopin.comac.cc/zp/ct/out/position",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -6936,12 +6894,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.comac.cc",
+        "url": "https://zhaopin.comac.cc/zp/ct/out/position",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "15-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -7109,7 +7067,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -7295,7 +7253,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.ckchip.com.cn",
+    "applyUrl": "https://www.cetc.com.cn",
     "announcementUrl": null,
     "startDate": "2026-08-28",
     "startText": null,
@@ -7307,12 +7265,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.ckchip.com.cn",
+        "url": "https://www.cetc.com.cn",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-28 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -7831,7 +7789,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.pudurobot.com",
+    "applyUrl": "https://pudutech.zhiye.com/campus/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -7843,7 +7801,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.pudurobot.com",
+        "url": "https://pudutech.zhiye.com/campus/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -8152,7 +8110,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.avicuav.com",
+    "applyUrl": "https://avicuas.zhiye.com/Campus",
     "announcementUrl": null,
     "startDate": "2026-09-08",
     "startText": null,
@@ -8164,7 +8122,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.avicuav.com",
+        "url": "https://avicuas.zhiye.com/Campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -8368,7 +8326,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://campus.huaqin.com",
+    "applyUrl": "https://jobs.huaqin.com/",
     "announcementUrl": null,
     "startDate": "2026-08-25",
     "startText": null,
@@ -8380,7 +8338,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://campus.huaqin.com",
+        "url": "https://jobs.huaqin.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -8496,7 +8454,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -8698,7 +8656,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.jacksewing.com",
+    "applyUrl": "https://chinajack.zhiye.com/Campus",
     "announcementUrl": null,
     "startDate": "2026-08-21",
     "startText": null,
@@ -8710,7 +8668,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.jacksewing.com",
+        "url": "https://chinajack.zhiye.com/Campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -9170,24 +9128,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.tuopu.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.tuopu.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-25",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-25 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -9276,7 +9227,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.joyson.cn",
+    "applyUrl": "https://www.joyson.com/index.php/join.html",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -9288,7 +9239,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.joyson.cn",
+        "url": "https://www.joyson.com/index.php/join.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -9326,7 +9277,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.xushenggroup.com",
+    "applyUrl": "https://www.nbxus.com/join.html",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -9338,7 +9289,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.xushenggroup.com",
+        "url": "https://www.nbxus.com/join.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -9621,7 +9572,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-20 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -9782,7 +9733,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://join.whchem.com",
+    "applyUrl": "https://wecruit.hotjob.cn/SU6a7ad69c43154813049755d7/pb/school.html",
     "announcementUrl": null,
     "startDate": "2026-09-02",
     "startText": null,
@@ -9794,7 +9745,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://join.whchem.com",
+        "url": "https://wecruit.hotjob.cn/SU6a7ad69c43154813049755d7/pb/school.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -9840,7 +9791,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.rongsheng.com/careers",
+    "applyUrl": "https://www.cnrspc.com/ProductInfoCategory?categoryId=818961&PageInfoId=0",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-08",
@@ -9852,7 +9803,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.rongsheng.com/careers",
+        "url": "https://www.cnrspc.com/ProductInfoCategory?categoryId=818961&PageInfoId=0",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -10013,24 +9964,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://careers.dupont.com/cn/zh",
+    "applyUrl": "https://careers.dupont.com/cn/zh/early-career-development-programs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://careers.dupont.com/cn/zh",
+        "url": "https://careers.dupont.com/cn/zh/early-career-development-programs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": null,
     "salaryBand": "15-35 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -10151,7 +10102,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-25 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -10192,24 +10143,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://zhaopin.baowu.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-10",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://zhaopin.baowu.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-10",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-28 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -10252,7 +10196,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.cmoc.com/careers",
+    "applyUrl": "https://cmoc.iguopin.com/job",
     "announcementUrl": null,
     "startDate": "2026-09-15",
     "startText": null,
@@ -10264,12 +10208,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.cmoc.com/careers",
+        "url": "https://cmoc.iguopin.com/job",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -10331,7 +10275,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -10368,24 +10312,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.chinalco.com.cn/careers",
+    "applyUrl": "https://www.chinalco.com.cn/rlzy/rlzy_zpxx/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "closed",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.chinalco.com.cn/careers",
+        "url": "https://www.chinalco.com.cn/rlzy/rlzy_zpxx/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "10-22 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -10424,24 +10368,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.jxcc.com/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.jxcc.com/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-20",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-22 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -10645,24 +10582,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.bewg.net/careers",
+    "applyUrl": "https://bewg.zhiye.com/campus/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "closed",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.bewg.net/careers",
+        "url": "https://bewg.zhiye.com/campus/jobs",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "10-22 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -10702,24 +10639,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://cnooc.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": "2026-09-21",
     "startText": null,
     "deadline": "2026-10-30",
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": "每人最多3岗可跨子分公司、统一线上机考11月上旬（双设备",
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://cnooc.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-22 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -11077,7 +11007,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.nrec.com",
+    "applyUrl": "https://nrec.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": "2026-08-26",
     "startText": null,
@@ -11089,12 +11019,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.nrec.com",
+        "url": "https://nrec.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -11133,7 +11063,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.sac-china.com",
+    "applyUrl": "https://sac2027.zhaopin.com/home/index.html",
     "announcementUrl": null,
     "startDate": "2026-08-25",
     "startText": null,
@@ -11145,12 +11075,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.sac-china.com",
+        "url": "https://sac2027.zhaopin.com/home/index.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-22 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -11297,7 +11227,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.xjelectric.com",
+    "applyUrl": "https://campus.51job.com/xjzp2027",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -11309,12 +11239,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.xjelectric.com",
+        "url": "https://campus.51job.com/xjzp2027",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-20 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -11625,7 +11555,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.gcl-tech.com",
+    "applyUrl": "https://www.gcltech.com/join.html",
     "announcementUrl": null,
     "startDate": "2026-07-01",
     "startText": null,
@@ -11637,7 +11567,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.gcl-tech.com",
+        "url": "https://www.gcltech.com/join.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -11683,7 +11613,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.mywind.com.cn",
+    "applyUrl": "https://mywind.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-10(预计)",
@@ -11695,7 +11625,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.mywind.com.cn",
+        "url": "https://mywind.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -11795,7 +11725,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.yankuangenergy.com",
+    "applyUrl": "https://zhaopin.shandong-energy.com/recruit",
     "announcementUrl": null,
     "startDate": "2026-08-28",
     "startText": null,
@@ -11807,12 +11737,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.yankuangenergy.com",
+        "url": "https://zhaopin.shandong-energy.com/recruit",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-18 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -11866,7 +11796,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-18 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12112,7 +12042,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-22 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -12165,7 +12095,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-25 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12199,7 +12129,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://career.abchina.com",
+    "applyUrl": "https://career.abchina.com/",
     "announcementUrl": null,
     "startDate": "2026-09-10",
     "startText": null,
@@ -12211,12 +12141,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://career.abchina.com",
+        "url": "https://career.abchina.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "9-22 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12308,7 +12238,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://career.cmbchina.com",
+    "applyUrl": "https://career.cmbchina.com/campus/home",
     "announcementUrl": null,
     "startDate": "2026-08-28",
     "startText": null,
@@ -12320,12 +12250,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://career.cmbchina.com",
+        "url": "https://career.cmbchina.com/campus/home",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-28 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -12378,7 +12308,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12484,7 +12414,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.citics.com",
+    "applyUrl": "https://careers.citics.com/campus/headquarters",
     "announcementUrl": null,
     "startDate": "2026-09-01",
     "startText": null,
@@ -12496,12 +12426,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.citics.com",
+        "url": "https://careers.citics.com/campus/headquarters",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-80 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -12560,7 +12490,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -12599,7 +12529,7 @@
     ],
     "education": "硕士起",
     "graduationWindow": null,
-    "applyUrl": "https://www.efunds.com.cn",
+    "applyUrl": "https://efunds.hotjob.cn/wt/efunds/web/index/campus",
     "announcementUrl": null,
     "startDate": "2026-09-07",
     "startText": null,
@@ -12611,12 +12541,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.efunds.com.cn",
+        "url": "https://efunds.hotjob.cn/wt/efunds/web/index/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-55 万/年（参考）",
     "priority": "match",
     "boom": 5
@@ -12656,7 +12586,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.chinaamc.com",
+    "applyUrl": "https://chinaamc.zhiye.com/yjszw",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(预计)",
@@ -12668,7 +12598,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.chinaamc.com",
+        "url": "https://chinaamc.zhiye.com/yjszw",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -12709,24 +12639,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://careers.blackrock.com",
+    "applyUrl": "https://careers.blackrock.com/job/hong-kong-sar/2027-summer-internship-program-apac/45831/90599500992",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
-    "deadlineText": null,
+    "deadlineText": "上海办公室未公布统一截止日；APAC 职位页标注香港/新加坡于 2026 年 6 月开放、东京滚动招聘",
     "sourceStatus": "open",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://careers.blackrock.com",
+        "url": "https://careers.blackrock.com/job/hong-kong-sar/2027-summer-internship-program-apac/45831/90599500992",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": "2026-09-12",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12780,7 +12710,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -12817,7 +12747,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://job.chinalife.com.cn",
+    "applyUrl": "https://chinalife.zhiye.com/custom/campus?hideMenu=1",
     "announcementUrl": null,
     "startDate": "2026-09-09",
     "startText": null,
@@ -12829,7 +12759,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://job.chinalife.com.cn",
+        "url": "https://chinalife.zhiye.com/custom/campus?hideMenu=1",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -12869,24 +12799,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.cpic.com.cn/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": "2026-09-05",
     "startText": null,
     "deadline": "2026-10-18",
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.cpic.com.cn/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-10",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-30 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -12979,7 +12902,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://hr.coscoshipping.com",
+    "applyUrl": "https://www.coscoshipping.com/col/col8015/index.html",
     "announcementUrl": null,
     "startDate": "2026-09-01",
     "startText": null,
@@ -12991,7 +12914,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://hr.coscoshipping.com",
+        "url": "https://www.coscoshipping.com/col/col8015/index.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -13108,7 +13031,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "25-60 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -13169,7 +13092,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-45 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -13385,7 +13308,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.cmschina.com",
+    "applyUrl": "https://wecruit.hotjob.cn/SU629dbc0c0dcad452299bc0f7/pb/school.html",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(预计)",
@@ -13397,12 +13320,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.cmschina.com",
+        "url": "https://wecruit.hotjob.cn/SU629dbc0c0dcad452299bc0f7/pb/school.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-25",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-38 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -13560,7 +13483,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-28 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -13680,7 +13603,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-45 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -13734,7 +13657,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -13954,7 +13877,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://career.cmbchina.com",
+    "applyUrl": "https://career.cmbchina.com/campus/home",
     "announcementUrl": null,
     "startDate": "2026-09-03",
     "startText": null,
@@ -13966,12 +13889,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://career.cmbchina.com",
+        "url": "https://career.cmbchina.com/campus/home",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-35 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -14170,7 +14093,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.ssetech.com.cn",
+    "applyUrl": "https://www.ssetech.com.cn/companyIntd/joinUs/",
     "announcementUrl": null,
     "startDate": "2026-09-03",
     "startText": null,
@@ -14182,12 +14105,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.ssetech.com.cn",
+        "url": "https://www.ssetech.com.cn/companyIntd/joinUs/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-40 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -14277,7 +14200,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.szkingdom.com",
+    "applyUrl": "https://szkingdom.zhiye.com/campus/",
     "announcementUrl": null,
     "startDate": "2026-08-27",
     "startText": null,
@@ -14289,12 +14212,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.szkingdom.com",
+        "url": "https://szkingdom.zhiye.com/campus/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-25 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -14328,7 +14251,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.pwccn.com",
+    "applyUrl": "https://www.pwccn.com/zh/careers/students.html",
     "announcementUrl": null,
     "startDate": "2026-08-03",
     "startText": null,
@@ -14340,12 +14263,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.pwccn.com",
+        "url": "https://www.pwccn.com/zh/careers/students.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "11-20 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -14379,7 +14302,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://wecruit.hotjob.cn",
+    "applyUrl": "https://wecruit.hotjob.cn/SU64365a780dcad43c5ae82bab/pb/school.html",
     "announcementUrl": null,
     "startDate": "2026-08-21",
     "startText": null,
@@ -14391,12 +14314,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://wecruit.hotjob.cn",
+        "url": "https://wecruit.hotjob.cn/SU64365a780dcad43c5ae82bab/pb/school.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "11-20 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -14749,7 +14672,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -14831,7 +14754,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.wuchan.com",
+    "applyUrl": "https://campus.wzgroup.cn/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(预计)",
@@ -14843,7 +14766,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.wuchan.com",
+        "url": "https://campus.wzgroup.cn/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -14886,7 +14809,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.xiangyu.cn",
+    "applyUrl": "https://www.xiangyu-group.com/recruitment",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(预计)",
@@ -14898,7 +14821,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.xiangyu.cn",
+        "url": "https://www.xiangyu-group.com/recruitment",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -15003,7 +14926,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.hengrui.com",
+    "applyUrl": "https://app.mokahr.com/m/campus-recruitment/hengrui/145997",
     "announcementUrl": null,
     "startDate": "2026-06-12",
     "startText": null,
@@ -15015,12 +14938,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.hengrui.com",
+        "url": "https://app.mokahr.com/m/campus-recruitment/hengrui/145997",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-20 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -15073,7 +14996,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -15424,7 +15347,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.sirio-pharma.com",
+    "applyUrl": "https://www.siriopharma.com/",
     "announcementUrl": null,
     "startDate": "2026-09-10",
     "startText": null,
@@ -15436,7 +15359,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.sirio-pharma.com",
+        "url": "https://www.siriopharma.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -15897,7 +15820,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://careers.united-imaging.com",
+    "applyUrl": "https://united-imaging.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": "2026-08-14",
     "startText": null,
@@ -15909,12 +15832,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://careers.united-imaging.com",
+        "url": "https://united-imaging.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "13-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -16514,7 +16437,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.donge-e-jiao.com",
+    "applyUrl": "https://wecruit.hotjob.cn/SU623314ce2f9d244b1b50a153/pb/index.html",
     "announcementUrl": null,
     "startDate": "2026-05-13",
     "startText": null,
@@ -16526,7 +16449,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.donge-e-jiao.com",
+        "url": "https://wecruit.hotjob.cn/SU623314ce2f9d244b1b50a153/pb/index.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -16698,7 +16621,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -16897,7 +16820,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://careers.miniso.com",
+    "applyUrl": "https://miniso.zhiye.com/Campus",
     "announcementUrl": null,
     "startDate": "2026-08-20",
     "startText": null,
@@ -16909,7 +16832,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://careers.miniso.com",
+        "url": "https://miniso.zhiye.com/Campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -17056,24 +16979,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.sinobiologics.com/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.sinobiologics.com/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-20",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-28 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -17114,7 +17030,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.yili.com",
+    "applyUrl": "https://yili.hotjob.cn/wt/yili/web/index/CompyiliPageindex_campus",
     "announcementUrl": null,
     "startDate": "2026-08-31",
     "startText": null,
@@ -17126,12 +17042,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.yili.com",
+        "url": "https://yili.hotjob.cn/wt/yili/web/index/CompyiliPageindex_campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "7-15 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -17182,7 +17098,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -17326,7 +17242,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.muyuanfoods.com/careers",
+    "applyUrl": "https://app.mokahr.com/campus-recruitment/muyuan/145076?locale=zh-CN",
     "announcementUrl": null,
     "startDate": "2026-09-01",
     "startText": null,
@@ -17338,7 +17254,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.muyuanfoods.com/careers",
+        "url": "https://app.mokahr.com/campus-recruitment/muyuan/145076?locale=zh-CN",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -17381,7 +17297,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.newhopeliuhe.com/careers",
+    "applyUrl": "https://newhope.zhiye.com/",
     "announcementUrl": null,
     "startDate": "2026-09-01",
     "startText": null,
@@ -17393,12 +17309,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.newhopeliuhe.com/careers",
+        "url": "https://newhope.zhiye.com/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-10",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-22 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -17432,24 +17348,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.beidahuang.com.cn/careers",
+    "applyUrl": "https://www.chinabdh.com/Announcement.html",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.beidahuang.com.cn/careers",
+        "url": "https://www.chinabdh.com/Announcement.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": null,
     "salaryBand": "8-18 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -17616,24 +17532,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://xiamenair2027.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": "2026-09-04",
     "startText": null,
     "deadline": "2026-10-04",
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://xiamenair2027.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-10",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-25 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -17723,24 +17632,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.shanghaiairport.com/careers",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-10",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://www.shanghaiairport.com/careers",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-08-20",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-22 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -17783,24 +17685,17 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://ctg.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": "2026-09-01",
     "startText": null,
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "rolling",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": "每人限投2个岗位、志愿分先后审核",
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://ctg.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-10",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -17839,7 +17734,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.oct-group.com/careers",
+    "applyUrl": "https://www.iguopin.com/company?id=10685313499072529",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
@@ -17851,7 +17746,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.oct-group.com/careers",
+        "url": "https://www.iguopin.com/company?id=10685313499072529",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -18219,24 +18114,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://www.ceg.com/careers",
+    "applyUrl": "https://www.chinaeducation.hk/",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.ceg.com/careers",
+        "url": "https://www.chinaeducation.hk/",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-08-20",
+    "verifiedAt": null,
     "salaryBand": "8-15 万/年（参考）",
     "priority": "backup",
     "boom": 3
@@ -18599,7 +18494,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://www.firmus.com.cn",
+    "applyUrl": "https://feihe.hotjob.cn/",
     "announcementUrl": null,
     "startDate": "2026-09-09",
     "startText": null,
@@ -18611,7 +18506,7 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://www.firmus.com.cn",
+        "url": "https://feihe.hotjob.cn/",
         "sourceType": "official-site",
         "publishedAt": null
       }
@@ -18733,7 +18628,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "6-12 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -18857,7 +18752,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -18962,24 +18857,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://maker.haier.net",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(秋招进行中)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://maker.haier.net",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "10-28 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -19042,7 +18930,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "9-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -19220,7 +19108,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -19336,7 +19224,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-30 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -19373,24 +19261,24 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": null,
+    "applyUrl": "https://walmart.zhaopin.com/jobs1/index.html",
     "announcementUrl": null,
     "startDate": "2026-08-21",
     "startText": null,
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "unverified",
+    "sourceStatus": "open",
     "process": null,
     "applicationLimit": null,
     "sources": [
       {
-        "title": "企业官网",
-        "url": "https://www.walmart.cn",
+        "title": "官方招聘入口",
+        "url": "https://walmart.zhaopin.com/jobs1/index.html",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-13",
     "salaryBand": "7-12 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -19422,7 +19310,7 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": null,
+    "applyUrl": "https://www.haidilao.com/join",
     "announcementUrl": null,
     "startDate": "2026-08-29",
     "startText": null,
@@ -19433,13 +19321,13 @@
     "applicationLimit": null,
     "sources": [
       {
-        "title": "企业官网",
-        "url": "https://www.haidilao.com",
+        "title": "官方招聘入口",
+        "url": "https://www.haidilao.com/join",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-13",
     "salaryBand": "8-15 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -19538,7 +19426,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://chery.zhiye1.com/campus",
+    "applyUrl": "https://chery.zhiye.com/Campus",
     "announcementUrl": null,
     "startDate": "2026-08-13",
     "startText": null,
@@ -19550,12 +19438,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://chery.zhiye1.com/campus",
+        "url": "https://chery.zhiye.com/Campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-20 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -19614,7 +19502,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-22 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -19800,7 +19688,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-12 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -19921,7 +19809,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -20094,7 +19982,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "20-45 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -20217,7 +20105,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "10-22 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -20650,7 +20538,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "8-15 万/年（参考）",
     "priority": "match",
     "boom": 4
@@ -20859,17 +20747,24 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": null,
+    "applyUrl": "https://app.mokahr.com/campus-recruitment/crland/168540?locale=zh-CN#/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(秋招主批次)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "unverified",
+    "sourceStatus": "open",
     "process": null,
     "applicationLimit": null,
-    "sources": [],
-    "verifiedAt": "2026-09-11",
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://app.mokahr.com/campus-recruitment/crland/168540?locale=zh-CN#/jobs",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
     "salaryBand": "12-25 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -21655,7 +21550,7 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": "https://gaze.cmct22.com/20260907/58ca1d7c6c0e42879aef08ffe34d7031/Avicsac2027/index.html",
+    "applyUrl": "https://sacavic.zhiye.com/campus",
     "announcementUrl": null,
     "startDate": "2026-08-26",
     "startText": null,
@@ -21667,12 +21562,12 @@
     "sources": [
       {
         "title": "官方招聘入口",
-        "url": "https://gaze.cmct22.com/20260907/58ca1d7c6c0e42879aef08ffe34d7031/Avicsac2027/index.html",
+        "url": "https://sacavic.zhiye.com/campus",
         "sourceType": "official-site",
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "12-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -21708,24 +21603,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://avic-xac.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09-05(已上线)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://avic-xac.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-28 万/年（参考）",
     "priority": "sprint",
     "boom": 4
@@ -21768,24 +21656,17 @@
     ],
     "education": null,
     "graduationWindow": null,
-    "applyUrl": "https://cssc.zhaopin.com",
+    "applyUrl": null,
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(正式批集中报名)",
     "deadline": null,
     "deadlineText": "2026-10(首批网申)",
-    "sourceStatus": "open",
+    "sourceStatus": "unverified",
     "process": null,
     "applicationLimit": null,
-    "sources": [
-      {
-        "title": "官方招聘入口",
-        "url": "https://cssc.zhaopin.com",
-        "sourceType": "official-site",
-        "publishedAt": null
-      }
-    ],
-    "verifiedAt": "2026-09-11",
+    "sources": [],
+    "verifiedAt": null,
     "salaryBand": "12-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -21891,7 +21772,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "18-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -21954,7 +21835,7 @@
         "publishedAt": null
       }
     ],
-    "verifiedAt": "2026-09-11",
+    "verifiedAt": "2026-09-23",
     "salaryBand": "15-40 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -22002,17 +21883,24 @@
     ],
     "education": "本科起",
     "graduationWindow": null,
-    "applyUrl": null,
+    "applyUrl": "https://norincogroupzhaopin.zhiye.com/campus/jobs",
     "announcementUrl": null,
     "startDate": null,
     "startText": "2026-09(9/22清华联合宣讲)",
     "deadline": null,
     "deadlineText": null,
-    "sourceStatus": "unverified",
+    "sourceStatus": "open",
     "process": null,
     "applicationLimit": null,
-    "sources": [],
-    "verifiedAt": "2026-09-11",
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://norincogroupzhaopin.zhiye.com/campus/jobs",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-12",
     "salaryBand": "12-35 万/年（参考）",
     "priority": "sprint",
     "boom": 5
@@ -22077,5 +21965,406 @@
     "salaryBand": "17-30 万/年（参考）",
     "priority": "sprint",
     "boom": 5
+  },
+  {
+    "id": "guoxin-2027-autumn",
+    "organizationId": "guoxin",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "投资岗",
+      "投资培训生",
+      "管理培训生",
+      "财务岗",
+      "审计岗",
+      "信息技术/数据开发",
+      "证券业务",
+      "党建/法务/运营"
+    ],
+    "locations": [
+      "北京",
+      "上海",
+      "广州",
+      "深圳",
+      "杭州",
+      "武汉"
+    ],
+    "majors": [
+      "机械制造",
+      "集成电路",
+      "生物技术",
+      "计算机",
+      "人工智能",
+      "电子信息",
+      "经济",
+      "金融",
+      "财务",
+      "法律",
+      "党建",
+      "管理"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://zp.crhc.cn/",
+    "announcementUrl": null,
+    "startDate": "2026-09-07",
+    "startText": null,
+    "deadline": "2026-10-23",
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://zp.crhc.cn/",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-12",
+    "salaryBand": null,
+    "priority": "sprint",
+    "boom": 4
+  },
+  {
+    "id": "dongfang-electric-2027-autumn",
+    "organizationId": "dongfang-electric",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "2027届校招岗位（官方投递页暂未展示职位清单）"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": null,
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "unverified",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [],
+    "verifiedAt": null,
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "harbin-electric-2027-autumn",
+    "organizationId": "harbin-electric",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "2027届校招岗位（官方招聘页职位清单当前暂无数据）"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": null,
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "unverified",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [],
+    "verifiedAt": null,
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "chinagold-2027-autumn",
+    "organizationId": "chinagold",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "江西金山公司2027年校园招聘岗",
+      "采矿技术员",
+      "地质技术员",
+      "选矿技术员",
+      "测量技术员",
+      "机电/电气技术员",
+      "冶金技术员",
+      "安全环保技术员"
+    ],
+    "locations": [],
+    "majors": [
+      "地测采选类",
+      "机电自动化类",
+      "工学类",
+      "理学类",
+      "安全环保类"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://hjzp.chinagoldgroup.com/recruit#/index",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://hjzp.chinagoldgroup.com/recruit#/index",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-12",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "chng-2027-autumn",
+    "organizationId": "chng",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "以官方招聘系统发布岗位为准"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://zhaopin.chng.com.cn",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://zhaopin.chng.com.cn",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "spic-2027-autumn",
+    "organizationId": "spic",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "以官方招聘平台发布岗位为准"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://www.spic.com.cn",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://www.spic.com.cn",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "cnnc-2027-autumn",
+    "organizationId": "cnnc",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "以国聘专区发布岗位为准"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://cnnc.iguopin.com",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://cnnc.iguopin.com",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "shanghai-electric-2027-autumn",
+    "organizationId": "shanghai-electric",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "以官方招聘站发布岗位为准"
+    ],
+    "locations": [
+      "北京",
+      "上海",
+      "深圳",
+      "南京",
+      "苏州",
+      "西安"
+    ],
+    "majors": [
+      "机械",
+      "电气",
+      "自动化",
+      "能源动力"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://sec.hotjob.cn",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://sec.hotjob.cn",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
+  },
+  {
+    "id": "cofco-2027-autumn",
+    "organizationId": "cofco",
+    "batchName": "2027 届秋季校园招聘",
+    "season": "autumn",
+    "employmentType": "graduate",
+    "conversion": "unknown",
+    "editions": [
+      "2027"
+    ],
+    "positions": [
+      "以官方网申入口发布岗位为准"
+    ],
+    "locations": [],
+    "majors": [
+      "以官方岗位要求为准"
+    ],
+    "education": null,
+    "graduationWindow": null,
+    "applyUrl": "https://campus.51job.com/cofco",
+    "announcementUrl": null,
+    "startDate": null,
+    "startText": null,
+    "deadline": null,
+    "deadlineText": null,
+    "sourceStatus": "open",
+    "process": null,
+    "applicationLimit": null,
+    "sources": [
+      {
+        "title": "官方招聘入口",
+        "url": "https://campus.51job.com/cofco",
+        "sourceType": "official-site",
+        "publishedAt": null
+      }
+    ],
+    "verifiedAt": "2026-09-13",
+    "salaryBand": null,
+    "priority": "match",
+    "boom": 4
   }
 ]

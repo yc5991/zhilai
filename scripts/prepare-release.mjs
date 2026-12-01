@@ -3,18 +3,24 @@ import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 import { ROOT, DATA_FILES, assertDataset } from "./validate-data.mjs";
+import { buildFeed } from "./build-feed.mjs";
 
 export const RUNTIME_FILES = [
   "index.html",
   "styles.css",
   "app.js",
   "lib/domain.js",
-  "_headers",
+  "lib/applications.js",
+  "lib/ics.js",
+  "feed.xml",
+  // 安全规则由主站构建合并到发布目录根 _headers，发布包内不再单独携带
   ...DATA_FILES.map((name) => "data/" + name + ".json"),
   "data/notes.json",
 ];
 export async function prepareRelease({ preview = false } = {}) {
   const data = await assertDataset({ publicRelease: !preview });
+  // 订阅源随发布包一起生成，保证 feed 与本次数据同源
+  await buildFeed();
   const contents = await Promise.all(
     RUNTIME_FILES.map(async (file) => [
       file,

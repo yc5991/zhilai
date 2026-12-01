@@ -9,6 +9,7 @@ import {
   statusOf,
   joinBatches,
   defaultFilters,
+  defaultStatus,
   readFilters,
   writeFilters,
   matches,
@@ -64,15 +65,65 @@ test("Beijing midnight and inclusive deadline day", () => {
     "closed",
   );
 });
-test("active excludes expired, future, stale and unverified records", () => {
+test("默认视图保留当前可投与近 14 天内核验的陈旧记录", () => {
+  assert.equal(f.status, "live");
+  assert.equal(readFilters(new URLSearchParams(""), data, today).status, "live");
   assert.deepEqual(
     batches.filter((b) => matches(b, f, today, 7)).map((b) => b.id),
-    ["test-active", "test-conversion", "test-rolling"],
+    ["test-active", "test-stale", "test-conversion", "test-rolling"],
   );
+  // 超过 14 天的陈旧记录不再进入默认视图
+  const older = {
+    ...active,
+    id: "test-old-stale",
+    verifiedAt: new Date(Date.parse(today) - 15 * 86400000)
+      .toISOString()
+      .slice(0, 10),
+  };
+  assert.equal(statusOf(older, today).effective, "stale");
+  assert.equal(matches(older, f, today, 7), false);
   assert.equal(statusOf(batches[1], today).effective, "closed");
   assert.equal(statusOf(batches[2], today).effective, "upcoming");
   assert.equal(statusOf(batches[3], today).effective, "stale");
   assert.equal(statusOf(batches[6], today).effective, "unverified");
+});
+test("全库都陈旧时默认视图降级为 stale，保证首屏非空", () => {
+  const staleOnly = fixture();
+  staleOnly.companies = staleOnly.companies.map((b) => ({
+    ...b,
+    sourceStatus: "open",
+    deadline: null,
+    verifiedAt: "2026-08-01",
+  }));
+  const filters = readFilters(new URLSearchParams(""), staleOnly, today);
+  assert.equal(filters.status, "stale");
+  const visible = staleOnly.companies.filter((b) =>
+    matches(b, filters, today, staleOnly.meta.staleAfterDays),
+  );
+  assert.ok(visible.length > 0);
+  assert.ok(visible.every((b) => statusOf(b, today).effective === "stale"));
+});
+test("当前可投与陈旧记录都没有时退回全部，不误报无机会", () => {
+  const allClosed = fixture();
+  allClosed.companies = allClosed.companies.map((b) => ({
+    ...b,
+    sourceStatus: "closed",
+    deadline: null,
+    verifiedAt: "2026-08-01",
+  }));
+  assert.equal(defaultStatus(joinBatches(allClosed), today, 7), "all");
+});
+test("待复核同时包含需要重新核验与信息待核验的记录", () => {
+  const ids = batches
+    .filter((b) => matches(b, { ...f, status: "pending" }, today, 7))
+    .map((b) => b.id)
+    .sort();
+  assert.deepEqual(ids, ["test-stale", "test-unverified"]);
+  assert.equal(
+    matches(batches[3], { ...f, status: "active" }, today, 7),
+    false,
+    "待复核的记录不能算作当前可投",
+  );
 });
 test("unknown deadline is not rolling; scheduled opening requires confirmation", () => {
   assert.equal(

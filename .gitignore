@@ -3,3 +3,21 @@ node_modules/
 
 .research/
 
+# 本地密钥与配置
+.env
+.env.*
+*.pem
+*.key
+
+# 系统与编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# 测试与打包产物
+coverage/
+feed.xml
+reports/
+*.tgz

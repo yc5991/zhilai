@@ -9,6 +9,15 @@
       content="职来，面向大学生的求职工具。按届别、行业和城市寻找校招与实习，核对招聘条件和官方来源"
     />
     <title>职来 · 大学生求职工具</title>
+<link rel="canonical" href="https://copyorange.cn/career-come/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Orange酱" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:title" content="职来 · 大学生求职工具" />
+<meta property="og:description" content="职来，面向大学生的求职工具。按届别、行业和城市寻找校招与实习，核对招聘条件和官方来源。" />
+<meta property="og:url" content="https://copyorange.cn/career-come/" />
+<meta property="og:image" content="https://copyorange.cn/og-cover.png" />
+<meta name="twitter:card" content="summary_large_image" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23000000' stroke='%23f5f7ff' stroke-width='1.6'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23f0873e' stroke-width='1.2' opacity='0.85'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23a8b4ff' stroke-width='0.8' opacity='0.45'/%3E%3C/svg%3E"
@@ -19,12 +28,28 @@
     <link
       rel="stylesheet"
       media="print"
-      onload="this.media='all'"
+      data-async-fonts
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="职来 · 最新招聘批次"
+      href="./feed.xml"
+    />
     <script type="module" src="./app.js"></script>
     <script>
+      // 字体样式表先按打印媒体加载，取到后再启用，既非阻塞也不依赖内联事件属性
+      (function () {
+        var fontLink = document.querySelector("link[data-async-fonts]");
+        if (!fontLink) return;
+        function enableFonts() {
+          fontLink.media = "all";
+        }
+        if (fontLink.sheet) enableFonts();
+        else fontLink.addEventListener("load", enableFonts);
+      })();
       // 看门狗：脚本没跑起来或数据迟迟不来时，给出手动重试入口
       (function () {
         function fail(message) {
@@ -46,6 +71,17 @@
           }
         }, true);
       })();
+      // 兜底操作：即使主脚本没加载成功，这两个按钮也能用
+      document.addEventListener("click", function (event) {
+        var target = event.target && event.target.closest ? event.target.closest("#reloadPage") : null;
+        if (!target) return;
+        event.preventDefault();
+        try {
+          if (window.caches) caches.keys().then(function (keys) { keys.forEach(function (k) { caches.delete(k); }); });
+        } catch (e) {}
+        try { localStorage.removeItem("orange_home_theme"); } catch (e) {}
+        location.href = location.pathname + "?r=" + Date.now();
+      });
     </script>
   </head>
   <body>
@@ -165,15 +201,19 @@
         <div class="section-heading">
           <h2 id="opportunities-title">找机会</h2>
         </div>
+        <p id="dataNotice" class="data-notice" hidden></p>
         <div id="loadStatus" class="notice" role="status" aria-live="polite">
           正在读取招聘清单…
         </div>
         <div id="loadError" class="notice error" role="alert" hidden>
           <div>
-            <strong>清单暂时没有加载成功</strong>
-            <p>请检查网络后重试，已选条件会保留</p>
+            <strong>清单没加载出来</strong>
+            <p>点下面按钮重试；还不行就清除缓存重试</p>
           </div>
-          <button id="retry" type="button">重新读取</button>
+          <div class="error-actions">
+            <button id="retry" type="button">重新读取</button>
+            <button id="reloadPage" type="button" class="text-button">清除缓存并重试</button>
+          </div>
         </div>
         <form
           id="filters"
@@ -227,12 +267,44 @@
             </div>
           </fieldset>
         </form>
+        <section id="tracker" class="tracker" aria-labelledby="tracker-title" hidden>
+          <div class="tracker-head">
+            <h3 id="tracker-title">我的投递看板</h3>
+            <p id="trackerStats" class="tracker-stats" role="status" aria-live="polite"></p>
+            <p class="tracker-hint">
+              记录只保存在这台设备的浏览器里；换设备请先备份再恢复
+            </p>
+          </div>
+          <div id="trackerTabs" class="tracker-tabs" role="group" aria-label="按投递状态筛选"></div>
+          <div class="tracker-actions">
+            <button type="button" id="exportIcs" class="text-button">导出日历 .ics</button>
+            <button type="button" id="exportBackup" class="text-button">备份我的投递</button>
+            <label class="text-button import-button">
+              恢复备份<input
+                type="file"
+                id="importBackup"
+                accept="application/json,.json"
+                hidden
+              />
+            </label>
+            <span id="trackerNote" class="tracker-note" role="status" aria-live="polite"></span>
+            <button type="button" id="cloudToggle" class="text-button" aria-expanded="false" hidden>云同步</button>
+          </div>
+          <div id="cloudPanel" class="cloud-panel" hidden>
+            <label class="cloud-code">同步码<input id="syncCode" maxlength="32" autocomplete="off" spellcheck="false" placeholder="16 位以上，A–Z 0–9" /></label>
+            <button type="button" id="cloudGenerate" class="text-button">生成新码</button>
+            <button type="button" id="cloudPush" class="text-button">保存并上传</button>
+            <button type="button" id="cloudPull" class="text-button">从云端合并</button>
+            <span id="cloudStatus" class="cloud-note" role="status" aria-live="polite">未启用，记录只在本机</span>
+          </div>
+        </section>
         <div class="results-bar">
           <div id="resultCount" role="status" aria-live="polite">等待清单</div>
           <label class="sort-label"
             >排序<select id="sort" aria-label="结果排序" disabled></select
           ></label>
         </div>
+        <p id="datasetState" class="dataset-state" role="status" aria-live="polite">正在核对资料状态</p>
         <div id="emptyState" class="empty-state" hidden>
           <svg viewBox="0 0 64 64" aria-hidden="true">
             <path d="M14 10h26l10 10v34H14zM39 10v12h11M23 32h18M23 41h12" />
@@ -241,6 +313,7 @@
           </svg>
           <h3 id="emptyTitle"></h3>
           <p id="emptyMessage"></p>
+          <button type="button" id="emptyPending" hidden>查看待复核资料</button>
           <button type="button" id="emptyReset" hidden>查看全部机会</button>
         </div>
         <div id="results"></div>
@@ -274,6 +347,11 @@
       </div>
       <footer>
         <p>职来 · 让每一次投递都有依据</p>
+        <p class="footer-links">
+          <a href="./feed.xml" type="application/atom+xml">订阅更新（RSS / Atom）</a>
+            <a href="https://github.com/yc5991/zhilai/issues/new/choose">提交企业或纠正信息</a>
+          <span class="quiet">新增和重新核验的批次会出现在订阅源里</span>
+        </p>
       </footer>
     </main>
     <dialog id="batchDialog" aria-labelledby="detailTitle">
