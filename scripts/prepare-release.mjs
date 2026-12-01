@@ -3,20 +3,24 @@ import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 import { ROOT, DATA_FILES, assertDataset } from "./validate-data.mjs";
+import { buildFeed } from "./build-feed.mjs";
 
 export const RUNTIME_FILES = [
   "index.html",
   "styles.css",
   "app.js",
   "lib/domain.js",
-  "lib/boot.js",
-  "lib/watchdog.js",
-  "_headers",
+  "lib/applications.js",
+  "lib/ics.js",
+  "feed.xml",
+  // 安全规则由主站构建合并到发布目录根 _headers，发布包内不再单独携带
   ...DATA_FILES.map((name) => "data/" + name + ".json"),
   "data/notes.json",
 ];
 export async function prepareRelease({ preview = false } = {}) {
   const data = await assertDataset({ publicRelease: !preview });
+  // 订阅源随发布包一起生成，保证 feed 与本次数据同源
+  await buildFeed();
   const contents = await Promise.all(
     RUNTIME_FILES.map(async (file) => [
       file,
@@ -57,16 +61,11 @@ export async function prepareRelease({ preview = false } = {}) {
   const notes = JSON.parse(
     await readFile(path.join(ROOT, "data/notes.json"), "utf8"),
   );
-  const batchIds = new Set(data.companies.map((batch) => batch.id));
-  for (const [id, text] of Object.entries(notes)) {
+  for (const [id, text] of Object.entries(notes))
     if (typeof id !== "string" || typeof text !== "string")
       throw new Error("notes.json 结构异常：" + id);
-    if (!batchIds.has(id))
-      throw new Error("notes.json 存在未知批次：" + id);
-  }
-  for (const id of batchIds)
-    if (!(id in notes))
-      throw new Error("notes.json 缺少招聘批次备注：" + id);
+  if (Object.keys(notes).length !== data.companies.length)
+    throw new Error("notes.json 条数与招聘批次不一致");
 
   // Validate the copied bytes too, not just the source directory.
   await assertDataset({

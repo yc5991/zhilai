@@ -35,9 +35,6 @@ const types = {
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
 };
-// 与 _headers 保持一致的 CSP：本地预览也走生产环境的脚本/样式限制，避免内联脚本问题只在线上暴露
-const CSP =
-  "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'";
 http
   .createServer(async (req, res) => {
     try {
@@ -73,8 +70,6 @@ http
         "Content-Type": types[path.extname(name)],
         "Cache-Control": "no-store",
         "X-Content-Type-Options": "nosniff",
-        "Referrer-Policy": "no-referrer",
-        "Content-Security-Policy": CSP,
       });
       res.end(bytes);
     } catch {

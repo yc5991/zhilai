@@ -444,28 +444,28 @@
     "id": "china-everbright-env",
     "name": "中国光大环境(集团)",
     "groupId": "energy",
-    "industryId": "environmental",
+    "industryId": "utilities",
     "nature": "unknown"
   },
   {
     "id": "longping-hightech",
     "name": "隆平高科",
     "groupId": "consumer",
-    "industryId": "agriculture-seed",
+    "industryId": "agriculture",
     "nature": "unknown"
   },
   {
     "id": "syngenta",
     "name": "先正达集团(Syngenta)",
     "groupId": "consumer",
-    "industryId": "agriculture-seed",
+    "industryId": "agriculture",
     "nature": "unknown"
   },
   {
     "id": "arcsoft",
     "name": "虹软科技",
     "groupId": "technology",
-    "industryId": "ai-bigdata",
+    "industryId": "ai-llm",
     "nature": "unknown"
   },
   {
@@ -1662,112 +1662,112 @@
     "id": "csc",
     "name": "中信建投",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "unknown"
   },
   {
     "id": "gtja-haitong",
     "name": "国泰海通(国泰君安+海通合并)",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "state"
   },
   {
     "id": "gf-securities",
     "name": "广发证券",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "unknown"
   },
   {
     "id": "ebscn",
     "name": "光大证券",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "unknown"
   },
   {
     "id": "cmschina",
     "name": "招商证券",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "unknown"
   },
   {
     "id": "citic-group",
     "name": "中信集团",
     "groupId": "finance",
-    "industryId": "securities-ib",
+    "industryId": "securities-fund",
     "nature": "unknown"
   },
   {
     "id": "cmb-network",
     "name": "招银网络科技",
     "groupId": "finance",
-    "industryId": "bank-fintech",
+    "industryId": "banking",
     "nature": "unknown"
   },
   {
     "id": "ccb-fintech",
     "name": "建信金科",
     "groupId": "finance",
-    "industryId": "bank-fintech",
+    "industryId": "banking",
     "nature": "state"
   },
   {
     "id": "antgroup",
     "name": "蚂蚁集团",
     "groupId": "finance",
-    "industryId": "bank-fintech",
+    "industryId": "banking",
     "nature": "unknown"
   },
   {
     "id": "duxiaoman",
     "name": "度小满",
     "groupId": "finance",
-    "industryId": "bank-fintech",
+    "industryId": "banking",
     "nature": "unknown"
   },
   {
     "id": "jd-technology",
     "name": "京东科技(京东集团新星计划)",
     "groupId": "finance",
-    "industryId": "bank-fintech",
+    "industryId": "banking",
     "nature": "unknown"
   },
   {
     "id": "picc",
     "name": "中国人保集团",
     "groupId": "finance",
-    "industryId": "insurance-am",
+    "industryId": "insurance-trust",
     "nature": "unknown"
   },
   {
     "id": "taikang",
     "name": "泰康集团(泰康资产/泰康人寿)",
     "groupId": "finance",
-    "industryId": "insurance-am",
+    "industryId": "insurance-trust",
     "nature": "unknown"
   },
   {
     "id": "nffund",
     "name": "南方基金",
     "groupId": "finance",
-    "industryId": "insurance-am",
+    "industryId": "insurance-trust",
     "nature": "unknown"
   },
   {
     "id": "cmb-wealth",
     "name": "招银理财",
     "groupId": "finance",
-    "industryId": "insurance-am",
+    "industryId": "insurance-trust",
     "nature": "unknown"
   },
   {
     "id": "citic-wealth",
     "name": "信银理财",
     "groupId": "finance",
-    "industryId": "insurance-am",
+    "industryId": "insurance-trust",
     "nature": "unknown"
   },
   {
@@ -2776,6 +2776,69 @@
     "name": "中国广核集团(CGN)",
     "groupId": "manufacturing",
     "industryId": "nuclear-energy",
+    "nature": "unknown"
+  },
+  {
+    "id": "guoxin",
+    "name": "中国国新控股有限责任公司",
+    "groupId": "finance",
+    "industryId": "securities-fund",
+    "nature": "unknown"
+  },
+  {
+    "id": "dongfang-electric",
+    "name": "中国东方电气集团有限公司",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "harbin-electric",
+    "name": "哈尔滨电气集团有限公司",
+    "groupId": "energy",
+    "industryId": "power-grid",
+    "nature": "unknown"
+  },
+  {
+    "id": "chinagold",
+    "name": "中国黄金集团有限公司",
+    "groupId": "energy",
+    "industryId": "mining",
+    "nature": "unknown"
+  },
+  {
+    "id": "chng",
+    "name": "中国华能集团有限公司",
+    "groupId": "energy",
+    "industryId": "power-generation",
+    "nature": "unknown"
+  },
+  {
+    "id": "spic",
+    "name": "国家电力投资集团有限公司",
+    "groupId": "energy",
+    "industryId": "power-generation",
+    "nature": "unknown"
+  },
+  {
+    "id": "cnnc",
+    "name": "中国核工业集团有限公司",
+    "groupId": "manufacturing",
+    "industryId": "nuclear-energy",
+    "nature": "unknown"
+  },
+  {
+    "id": "shanghai-electric",
+    "name": "上海电气集团",
+    "groupId": "manufacturing",
+    "industryId": "highend-equipment",
+    "nature": "unknown"
+  },
+  {
+    "id": "cofco",
+    "name": "中粮集团有限公司",
+    "groupId": "consumer",
+    "industryId": "food-beverage",
     "nature": "unknown"
   }
 ]

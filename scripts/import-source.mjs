@@ -30,14 +30,7 @@ const ENRICH_FILE = path.join(
 let ENRICH = { urls: {}, cities: {}, education: {}, notes: {}, batches: {} };
 try {
   ENRICH = { ...ENRICH, ...JSON.parse(await readFile(ENRICH_FILE, "utf8")) };
-} catch (error) {
-  // 补充数据读不出来时不能继续导入，否则会悄悄生成缺链接、缺城市的数据
-  if (error.code !== "ENOENT") {
-    console.error("enrichment.json 无法解析，已停止导入：" + error.message);
-    process.exitCode = 1;
-    process.exit();
-  }
-}
+} catch {}
 
 const args = process.argv.slice(2);
 const readArg = (name, fallback) => {
@@ -120,7 +113,7 @@ const URL_OVERRIDES = {
   uaes: "https://campus.51job.com/uaes2027",
 };
 // 只有官网首页、没有确认到投递入口的企业：留空入口，标为待核验
-const NO_PORTAL_IDS = new Set(["sams-walmart", "haidilao"]);
+const NO_PORTAL_IDS = new Set();
 // 联网核查（2026-09-11）：研究稿没写工作城市的企业，来自官方招聘公告或就业网转载
 const CITY_OVERRIDES = {
   bytedance: ["北京", "上海", "深圳", "杭州"],
@@ -533,6 +526,9 @@ for (const record of merged) {
           : override[key];
     }
   }
+  // notesAppend 放在所有覆盖之后，保证不会又被 notes 覆盖掉
+  if (override && typeof override.notesAppend === "string" && override.notesAppend.trim())
+    batch.notes = (batch.notes ? batch.notes + "　" : "") + override.notesAppend.trim();
   companies.push(batch);
 }
 

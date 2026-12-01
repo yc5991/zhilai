@@ -2,7 +2,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { fixture } from "./fixture.mjs";
 import { validateDataset, readDataset } from "../scripts/validate-data.mjs";
-const options = { today: "2026-09-11" };
+import { todayCN } from "../lib/domain.js";
+// 用系统当天日期，避免日更后核验日期晚于写死的“今天”
+const options = { today: todayCN() };
 test("valid isolated fixture and imported official dataset pass", async () => {
   assert.deepEqual(validateDataset(fixture(), options), []);
   assert.deepEqual(validateDataset(await readDataset(), options), []);

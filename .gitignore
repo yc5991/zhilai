@@ -18,4 +18,6 @@ Thumbs.db
 
 # 测试与打包产物
 coverage/
+feed.xml
+reports/
 *.tgz

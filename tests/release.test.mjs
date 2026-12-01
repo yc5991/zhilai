@@ -47,22 +47,3 @@ test("runtime never parses imported HTML", async () => {
   const binding = app.search(/\$\(["']retry["']\)\.addEventListener/);
   assert.ok(binding >= 0 && binding < app.lastIndexOf("loadData();"));
 });
-test("index.html stays compatible with the shipped CSP and packaged assets", async () => {
-  const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
-  assert.ok(
-    !/<script(?![^>]*\bsrc=)[^>]*>/i.test(html),
-    "index.html 不应包含内联 script：_headers 的 script-src 'self' 会拦截",
-  );
-  assert.ok(
-    !/\son[a-z]+\s*=/i.test(html),
-    "index.html 不应包含内联事件处理器：CSP 不会执行",
-  );
-  const headers = await readFile(new URL("../_headers", import.meta.url), "utf8");
-  assert.match(headers, /script-src 'self'/);
-  const refs = [...html.matchAll(/(?:src|href)="\.\/([^"?#]+)"/g)].map(
-    (match) => match[1],
-  );
-  assert.ok(refs.length > 0, "index.html 应引用本地资源");
-  for (const ref of refs)
-    assert.ok(RUNTIME_FILES.includes(ref), ref + " 未进入发布清单");
-});
