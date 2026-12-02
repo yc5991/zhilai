@@ -1,5 +1,7 @@
 # 职来 · Zhilai
 
+[![CI](https://github.com/yc5991/zhilai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yc5991/zhilai/actions/workflows/ci.yml)
+
 职来汇总公开的校招与实习信息。按届别、城市、行业和岗位筛选机会，投递前可以打开官方公告核对条件和截止时间。
 
 [打开职来](https://copyorange.cn/career-come/) · [订阅招聘更新](https://copyorange.cn/career-come/feed.xml) · [补充或纠正信息](https://github.com/yc5991/zhilai/issues/new/choose)
